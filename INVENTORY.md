@@ -1,33 +1,33 @@
-# 道具の棚卸し  2026-12-05 01:15
+# 道具の棚卸し  2026-12-06 01:15
 
 ## Skill  (18)
 
-- **bom**（全体・11-28 (6日前)）— BOM (Bill of Materials) management for electronics projects — the workflow skill that coordinates DigiKey, Mouser, LCSC, element14, JLCPCB,…
-- **datasheets**（全体・11-28 (6日前)）— Extract structured specifications from electronic component datasheet PDFs — pinouts, electrical characteristics, peripherals, topology, and…
-- **dataviz**（全体・08-13 (113日前)）— Use whenever you are about to create ANY chart, graph, plot, dashboard, or data visualization in any medium (HTML/React artifact, SVG, matpl…
-- **ef-power-talk**（全体・11-17 (17日前)）— 電源の話（EF DELTA Max・ポタ電・壁充電・自前SOC・taper2・JEPX の安い枠・充電グラフ）をするとき最初に引く。SOC が3種類あること、データの置き場、グラフの作り方、やってはいけない操作がここにある。
-- **frontend-design**（全体・08-27 (99日前)）— Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one.
-- **inbox**（全体・11-25 (9日前)）— 常駐の Claude Code（tmux）などへ別会話・バッチ・タイマーから非同期に連絡を渡す 「受け箱（~/hub/inbox/<受け手>/）」の読み書き手順。
-- **kicad**（全体・11-28 (6日前)）— Analyze KiCad projects and PDF schematics: schematics, PCB layouts, Gerbers, footprints, symbols, netlists, and design rules.
-- **kicad-draw**（全体・11-28 (6日前)）— KiCad の回路図を「読める図」に描く・引き直すときの、本人の作風と手順。回路図を新しく作る、生成スクリプトで .kicad_sch を作る、配置・配線・見た目を整えるとき、「回路図を作って」「見づらい」「引き直して」「配置を整えて」「コンパクトに」と言われたときに使う。
-- **offload**（全体・10-18 (47日前)）— 大きな入力（ログ・長いファイル・多数のファイル）を読む前、または「外注して」「分業して」「Fuguに」「アングラさんに」「ローカルLLMで」「サブエージェントに」「調べておいて」「棚卸しして」「ログを索引化して」と言われたときに引く。
-- **power-pcb-design**（全体・12-03 (1日前)）— Review, create, or improve power-electronics PCBs in any CAD tool, including converters, inverters, motor drives, gate drivers, power suppli…
-- **reception**（全体・11-21 (13日前)）— 常駐の受付（Sonnet）が、本人の発言を「自分で答える／Opus の分身に投げる／窓を Opus に切り替える」のどれにするか決める表。常駐で本人の発言を受けたら毎回、最初に引く。
-- **session-start-hook**（全体・08-13 (113日前)）— Creating and developing startup hooks for Claude Code on the web.
-- **skill-creator**（全体・08-27 (99日前)）— Create new skills, modify and improve existing skills, and measure skill performance.
-- **spice**（全体・11-28 (6日前)）— Run automatic SPICE simulations on subcircuits detected from KiCad schematic analysis — validates filter frequencies, divider ratios, opamp…
-- **tamorian7**（全体・08-13 (113日前)）— Tamorian7 の Knowledge Garden(alinxcy/Tamorian7.com)にコンテンツを足す・整える ときの単一の入口。
-- **update-state**（全体・08-13 (113日前)）— Tamorian7 の STATE.md（現在の状態のスナップショット）を規定スキーマどおりに 更新し、検証してから書く。作業を止める前、区切りがついたとき、前提が変わった とき、次の一手が変わったとき、試してダメだった方法が分かったときに使う。
-- **tamorian7**（この repo・09-12 (83日前)）— Tamorian7 の Knowledge Garden(alinxcy/Tamorian7.com)にコンテンツを足す・整える ときの単一の入口。
-- **update-state**（この repo・08-20 (106日前)）— Tamorian7 の STATE.md（現在の状態のスナップショット）を規定スキーマどおりに 更新し、検証してから書く。作業を止める前、区切りがついたとき、前提が変わった とき、次の一手が変わったとき、試してダメだった方法が分かったときに使う。
+- **bom**（全体・11-28 (7日前)）— BOM (Bill of Materials) management for electronics projects — the workflow skill that coordinates DigiKey, Mouser, LCSC, element14, JLCPCB,…
+- **datasheets**（全体・11-28 (7日前)）— Extract structured specifications from electronic component datasheet PDFs — pinouts, electrical characteristics, peripherals, topology, and…
+- **dataviz**（全体・08-13 (114日前)）— Use whenever you are about to create ANY chart, graph, plot, dashboard, or data visualization in any medium (HTML/React artifact, SVG, matpl…
+- **ef-power-talk**（全体・11-17 (18日前)）— 電源の話（EF DELTA Max・ポタ電・壁充電・自前SOC・taper2・JEPX の安い枠・充電グラフ）をするとき最初に引く。SOC が3種類あること、データの置き場、グラフの作り方、やってはいけない操作がここにある。
+- **frontend-design**（全体・08-27 (100日前)）— Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one.
+- **inbox**（全体・11-25 (10日前)）— 常駐の Claude Code（tmux）などへ別会話・バッチ・タイマーから非同期に連絡を渡す 「受け箱（~/hub/inbox/<受け手>/）」の読み書き手順。
+- **kicad**（全体・11-28 (7日前)）— Analyze KiCad projects and PDF schematics: schematics, PCB layouts, Gerbers, footprints, symbols, netlists, and design rules.
+- **kicad-draw**（全体・11-28 (7日前)）— KiCad の回路図を「読める図」に描く・引き直すときの、本人の作風と手順。回路図を新しく作る、生成スクリプトで .kicad_sch を作る、配置・配線・見た目を整えるとき、「回路図を作って」「見づらい」「引き直して」「配置を整えて」「コンパクトに」と言われたときに使う。
+- **offload**（全体・10-18 (48日前)）— 大きな入力（ログ・長いファイル・多数のファイル）を読む前、または「外注して」「分業して」「Fuguに」「アングラさんに」「ローカルLLMで」「サブエージェントに」「調べておいて」「棚卸しして」「ログを索引化して」と言われたときに引く。
+- **power-pcb-design**（全体・12-03 (2日前)）— Review, create, or improve power-electronics PCBs in any CAD tool, including converters, inverters, motor drives, gate drivers, power suppli…
+- **reception**（全体・11-21 (14日前)）— 常駐の受付（Sonnet）が、本人の発言を「自分で答える／Opus の分身に投げる／窓を Opus に切り替える」のどれにするか決める表。常駐で本人の発言を受けたら毎回、最初に引く。
+- **session-start-hook**（全体・08-13 (114日前)）— Creating and developing startup hooks for Claude Code on the web.
+- **skill-creator**（全体・08-27 (100日前)）— Create new skills, modify and improve existing skills, and measure skill performance.
+- **spice**（全体・11-28 (7日前)）— Run automatic SPICE simulations on subcircuits detected from KiCad schematic analysis — validates filter frequencies, divider ratios, opamp…
+- **tamorian7**（全体・08-13 (114日前)）— Tamorian7 の Knowledge Garden(alinxcy/Tamorian7.com)にコンテンツを足す・整える ときの単一の入口。
+- **update-state**（全体・08-13 (114日前)）— Tamorian7 の STATE.md（現在の状態のスナップショット）を規定スキーマどおりに 更新し、検証してから書く。作業を止める前、区切りがついたとき、前提が変わった とき、次の一手が変わったとき、試してダメだった方法が分かったときに使う。
+- **tamorian7**（この repo・09-12 (84日前)）— Tamorian7 の Knowledge Garden(alinxcy/Tamorian7.com)にコンテンツを足す・整える ときの単一の入口。
+- **update-state**（この repo・08-20 (107日前)）— Tamorian7 の STATE.md（現在の状態のスナップショット）を規定スキーマどおりに 更新し、検証してから書く。作業を止める前、区切りがついたとき、前提が変わった とき、次の一手が変わったとき、試してダメだった方法が分かったときに使う。
 
 ## サブエージェント  (5)
 
-- **hand**（全体・11-18 (16日前)）— 読んで少し考えれば済む軽い作業（札の更新・scratch や日記の要約・小さな直し・ 定型の書き換え・ログを読んで状況をまとめる）を代わりにやる Sonnet の手。runner（Haiku） では取り違えるが、設計・判断・本人への返事までは要らないもの。結論だけ短く返す。
-- **runner**（全体・10-18 (47日前)）— 出力がかさむ機械的な作業（テストを走らせる・ログや差分を読む・複数ファイルを検索する・ 外注の成果物の件数を数える）を代わりにやって、結論だけ短く返す係。本体（上位モデル）の 文脈に長い出力を入れないための分離。判断・設計・ユーザーへの返事はしない。
-- **garden-hand**（この repo・08-18 (108日前)）— Tamorian7.com のリポジトリを実際に触って、検証まで通して、コミットして返す手。 「STATE.md 直しといて」「/state/ にこれ足して」「check 通して」「あのページ直して」 のように、対象がこのリポジトリの中で完結する編集作業に使う。
-- **honest-reviewer**（この repo・08-17 (110日前)）— 公開前の記事・ノートをレビューし、「言いすぎ」と「未確認」を指摘する。公開前や 「これ出して大丈夫?」と聞かれたときに使う。指摘は多くなりがちで会話を埋めるため、 別コンテキストで走らせて指摘リストだけ返す。
-- **promotion-reviewer**（この repo・08-17 (110日前)）— seeds / log / garden の在庫を棚卸しし、昇格と破棄を提案する。「種たまってない?」 「棚卸しして」と言われたとき、および seeds が増えてきたときに使う。全ファイルを 読む重い作業なので会話でやらず、別コンテキストで走らせて結果だけ返す。
+- **hand**（全体・11-18 (17日前)）— 読んで少し考えれば済む軽い作業（札の更新・scratch や日記の要約・小さな直し・ 定型の書き換え・ログを読んで状況をまとめる）を代わりにやる Sonnet の手。runner（Haiku） では取り違えるが、設計・判断・本人への返事までは要らないもの。結論だけ短く返す。
+- **runner**（全体・10-18 (48日前)）— 出力がかさむ機械的な作業（テストを走らせる・ログや差分を読む・複数ファイルを検索する・ 外注の成果物の件数を数える）を代わりにやって、結論だけ短く返す係。本体（上位モデル）の 文脈に長い出力を入れないための分離。判断・設計・ユーザーへの返事はしない。
+- **garden-hand**（この repo・08-18 (109日前)）— Tamorian7.com のリポジトリを実際に触って、検証まで通して、コミットして返す手。 「STATE.md 直しといて」「/state/ にこれ足して」「check 通して」「あのページ直して」 のように、対象がこのリポジトリの中で完結する編集作業に使う。
+- **honest-reviewer**（この repo・08-17 (111日前)）— 公開前の記事・ノートをレビューし、「言いすぎ」と「未確認」を指摘する。公開前や 「これ出して大丈夫?」と聞かれたときに使う。指摘は多くなりがちで会話を埋めるため、 別コンテキストで走らせて指摘リストだけ返す。
+- **promotion-reviewer**（この repo・08-17 (111日前)）— seeds / log / garden の在庫を棚卸しし、昇格と破棄を提案する。「種たまってない?」 「棚卸しして」と言われたとき、および seeds が増えてきたときに使う。全ファイルを 読む重い作業なので会話でやらず、別コンテキストで走らせて結果だけ返す。
 
 ## フック  (22)
 
@@ -54,323 +54,325 @@
 - **PreToolUse**（全体・matcher=Bash）— `python3 ~/hub/memory-pull/pull_inject.py 2>/dev/null || true`
 - **PreToolUse**（全体・matcher=*）— `python3 ~/.claude/handoffs/tools/streak_nudge.py`
 
-## 道具  (313)
+## 道具  (315)
 
-- **adapters.py**（08-26 (100日前)）— サービスごとの読み取り。**ここだけがサービスに依存する。**
-- **agy_safe.sh**（12-01 (3日前)）— アングラさん(Antigravity CLI = agy)を、**書き込みを作業フォルダだけに限って**起動する。2026-10-06。
-- **agy_usage.sh**（09-04 (91日前)）— **agy(Antigravity CLI)の残り枠を見る。** headless(-p)には /usage が無いので、 対話セッションへパイプで1コマンドだけ流して終わらせる（2026-09-04 に確認した手）。
-- **ai_status.py**（10-06 (59日前)）— 各 AI が「いま何をしていて、何が宙に浮いているか」を MQTT に貼る。週次の棚卸しが読む。
-- **ai_weekly.py**（10-06 (59日前)）— 週次の棚卸し。各 AI が MQTT(ai/<話題>/status) に貼った状態と、機械が拾える事実を1ページにまとめる。
-- **analyze_export.py**（08-25 (101日前)）— 書き出しの**形式**を Fugu に分析させる。中身は送らない。
-- **ask_resident.py**（11-18 (17日前)）— Ask the resident Claude via tmux and wait for a correlated inbox reply.
-- **batch_index.py**（08-26 (100日前)）— 選んだ会話にだけ議事録を作る。**全部はやらない。**
-- **build_inventory.py**（09-02 (93日前)）— **「できたもの」の目録を、道具そのものから生成する。**
-- **catalog.py**（08-26 (100日前)）— 会話の**目次**を作る。3段の一番上。
-- **claude_usage.py**（08-22 (104日前)）— Claude Code の消費トークンを、トランスクリプトから集計する。
-- **codex_safe.sh**（12-03 (1日前)）— Codex（コデちゃん）を、**書き込みを作業フォルダだけに限って**起動する。2026-10-02。
-- **context_cost.py**（08-26 (100日前)）— **文脈に入れたものが、その後いくらかかり続けるか**を実測する。
-- **convo.py**（08-26 (100日前)）— 会話ログの中間形式。仕様は ../FORMAT.md。
-- **daily.sh**（08-26 (100日前)）— 定期タスクを走らせ、**成功したら印を置く。**
-- **daily_log.sh**（10-20 (45日前)）— **前日分の log 記事が無ければ、Claude を headless で起こして書かせる。**
-- **describe_artifacts.py**（08-22 (104日前)）— Drive の成果物に一行説明を付ける。中身を少しだけ見て、Fugu に書かせる。
-- **diary_dump.py**（10-11 (54日前)）— 会話の記録（Claude Code の jsonl）から、**指定した日（JST）のやりとりだけ**を、読める文字に起こす。2026-10-11。
-- **diary_hook.py**（10-20 (45日前)）— Stop / PreCompact 用の非同期日記フック。設定と運用上の選択は REPORT.md を参照。
-- **diary_inject.py**（10-12 (53日前)）— **直近の日記の「決」と見出しを、セッションの最初と compact のあとに差し込む。** UserPromptSubmit フック用。2026-10-11。
-- **diary_nightly.sh**（10-11 (54日前)）— 昨日（または指定日）の会話の記録から、Codex（heavy）に日記の下書きを作らせて inbox に置く。2026-10-11。
-- **digest.py**（08-27 (100日前)）— 今夜のコミットを、リポジトリごとにまとめる。
-- **distill.py**（09-17 (78日前)）— **大きなログを、Claude へ渡す前に縮める。** 機械で削り、残りをローカル LLM に要約させる。
-- **drafts_server.py**（10-20 (45日前)）— 記事の下書き（~/hub/drafts/）を、スマホから Tailscale 越しに読むためのページ。2026-10-20。
-- **drive_manifest.py**（08-22 (104日前)）— Drive にある成果物の目録を作る。実体は動かさない。
-- **dump_session.py**（08-27 (99日前)）— Claude Code のトランスクリプトから会話をテキストに起こす。要約しない。
-- **extract_convo.py**（08-17 (109日前)）— Codex の rollout jsonl から会話だけを抜く。要約しない。落とすのはノイズだけ。
-- **fence_emphasis.py**（08-27 (99日前)）— コード塊(```)の中に markdown の強調が残っていないか探す。
-- **fill_index.py**（08-30 (96日前)）— 索引の**穴を埋める**。取り込みのときに落ちたものを後から拾い直す。
-- **find_plug.py**（08-28 (98日前)）— プラグを LAN から探す。**IP が変わっても MAC で見つける。**
-- **fugu_perf.py**（08-27 (100日前)）— Fugu の応答特性を、手元の UsageRecord だけから測る。外注はしない。
-- **handoff.py**（09-02 (93日前)）— **申し送りの「今の事実」を、手書きから生成に変える。**
-- **inbox.py**（11-18 (17日前)）— File-based inbox CLI for asynchronous messages between agents/tools.
-- **inbox_watch.py**（10-08 (57日前)）— inbox/ に置かれた会話ログを、索引まで自動で仕上げる。
-- **index_chats.py**（09-18 (77日前)）— **Claude.ai から書き出した会話ログに、機械が引ける索引を付ける。**
-- **inject_pending.py**（08-30 (96日前)）— **次に人が喋ったときに、置き手紙を1回だけ渡す。**
-- **inspect_export.py**（08-25 (101日前)）— 書き出し(claude.ai / ChatGPT)の中身を、形式を仮定せずに報告する。
-- **inventory.py**（09-02 (93日前)）— **Skill / サブエージェント / フック / 常駐サービスの棚卸し。**
-- **limits.py**（11-30 (4日前)）— Claude / Codex / Antigravity の枠の残りを1画面に並べる。
-- **link_articles.py**（09-17 (78日前)）— **記事どうしのリンク候補を出す。** 書き込みはしない。提案だけを出す。
-- **make_index.py**（08-30 (96日前)）— 会話ログを塊に割り、各塊の索引を Fugu(base) に作らせる。
-- **notify.py**（08-31 (95日前)）— **次に人が喋ったときに伝えたいことを、置き手紙に足す。**
-- **offload_keep.py**（08-31 (95日前)）— **外注の入力と出力を残す。後から別の相手に同じ問いを投げられるように。**
-- **offload_log.py**（08-30 (96日前)）— **外注を1本の台帳に落とす。Fugu もローカルも同じ行に。**
-- **offload_stat.py**（08-30 (96日前)）— **外注の効果を読む。** `offload.jsonl` だけを見る。外注はしない。
-- **outsource_log.py**（10-11 (54日前)）— 外注（Codex・アングラ）を1回呼ぶたびに、1行を `.stamps/outsource.jsonl` へ追記する。2026-10-11。
-- **path_deps.py**（08-27 (99日前)）— 道具が cwd に依存しているかを数える。
-- **postcompact_inject.py**（08-30 (96日前)）— compact の直後に、`precompact_snapshot.py` が残した1枚を読み戻す。
-- **precompact_snapshot.py**（10-18 (47日前)）— compact の直前に、**機械で分かる状態だけ**を1枚に落とす。
-- **prep_workdir.sh**（10-18 (47日前)）— 外注（コデ・アングラ）の作業フォルダを用意する。2026-10-18。 prep_workdir.sh <名前> [写すもの...] → ~/codex-work/<名前>/ を作り、写すものをコピーし、git init…
-- **quarantine_index.py**（08-27 (99日前)）— ゲートに掛かる索引を .rejected へ退避する。**消さない。**
-- **read_gate.py**（08-22 (104日前)）— 重い読み込み(inbox の索引など)をやってよいタイミングかを判定する。
-- **recall.py**（08-26 (100日前)）— **作る前に探す。** 過去の会話・記録・決定を横断して引く。
-- **reception_inject.py**（11-21 (13日前)）— 常駐（cwd が Tamorian7.com）の発言ごとに受付の一言を差し込む。2026-11-21。dream など他の場所では黙る。
-- **rederive.py**（08-26 (100日前)）— compact で失った文脈の「見える影」を測る。
-- **register_diary_hook.py**（10-20 (45日前)）— 日記のフック（diary_hook.py）を ~/.claude/settings.json の Stop と PreCompact に登録する。**本人が打つ用。** 2026-10-20。
-- **render_inventory.py**（08-31 (95日前)）— 目録を1枚の HTML にする。**集める側（build_inventory）と分ける。**
-- **restart_resident_after_agy.sh**（11-22 (12日前)）— 常駐の窓(既定 sonnet:0.0)を、アングラの作業が終わってから再起動する。2026-11-22 本人「sh作っておいて、アングラの計算が返ってきたらこのセッションを再起動して」。
-- **rewrite_past.sh**（10-18 (47日前)）— **枠が余ったときだけ、過去の log 記事を別の執筆者に書き直させ、案として別の場所に置く。** 2026-10-06 本人了承。
-- **route.py**（09-03 (93日前)）— **どこへ投げるかを1箇所で決める。** いままでこの場所が無かった。
-- **safe_write.py**（08-26 (100日前)）— 導出ファイルを**黙って縮ませない**書き出し。
-- **save_claude_token.sh**（11-29 (5日前)）— claude setup-token で出た長期トークンを、画面にも会話にも出さずに保存する。2026-11-29。 本人 11/29「今やりましょう」（ログインが 12/02 までに切れうる警告。
-- **seed_filter.py**（08-27 (100日前)）— 候補199件を Fugu に判定させる。**「他人の成果か、ただの語か」だけ。**
-- **skill_gather.py**（09-02 (93日前)）— Skill を foundation に集め、~/.claude/skills/ からリンクを張る。
-- **skill_log.py**（08-27 (99日前)）— Skill が呼ばれるたびに1行残す。フックから叩かれる。
-- **skill_map.py**（08-27 (99日前)）— **Skill がどこに何個あるか**を、置き場所をまたいで一覧にする。
-- **skill_usage.py**（10-02 (63日前)）— **Skill がどれだけ呼ばれたか**を、会話記録（~/.claude/projects/*/*.jsonl）から数える。
-- **slice_talk.py**（08-31 (95日前)）— **会話ログから「喋った部分」だけを切り出し、秘密を洗って外注に渡す。**
-- **start-chat.sh**（08-17 (109日前)）— fugu-lab の chat アプリを起動する。外注を JSONL に記録させるために要る。 ポートは fugu_offload.py の既定 (8150) に合わせる。README の 8137 とは食い違っている。
-- **state_files.py**（08-27 (99日前)）— 「状態を書いたファイル」が手元にいくつあるかを数える。
-- **state_stale.py**（09-02 (93日前)）— **STATE.md が古びたら、ネタ帳へ1行積む。** 本人には催促しない。
-- **streak_nudge.py**（11-21 (13日前)）— Tamorian7.com の本体が道具を5回続けて使ったら振り分けを促す。
-- **switch_model.sh**（11-21 (13日前)）— 常駐の窓（既定 sonnet:0.0）のモデルを切り替える。2026-11-21 受付を Sonnet にした（本人「いいですわよん」）。
-- **sync_drive.sh**（08-26 (100日前)）— Google Drive の受け渡しフォルダを inbox へ落とす。
-- **term_inject.py**（10-11 (54日前)）— **発言に用語集の語が出たら、その語の定義だけを差し込む。** UserPromptSubmit フック用。2026-10-11。
-- **test_diary_dump.py**（10-11 (54日前)）— 
-- **test_diary_hook.py**（10-20 (45日前)）— 外部コマンドは必ず偽物。作業場内に作った一時領域以外には書かない。
-- **test_diary_inject.py**（10-12 (53日前)）— 
-- **test_inbox.py**（11-18 (17日前)）— Tests for inbox.py using temporary directories only.
-- **test_route.py**（09-03 (93日前)）— 振り分けの試験。**今日 手でやった判断を、実装が再現できるか。**
-- **test_term_inject.py**（10-11 (54日前)）— 
-- **test_tmux_say.py**（11-27 (7日前)）— All subprocesses are forbidden; exercise capture -> decision -> send effects.
-- **tmux_say.py**（11-27 (7日前)）— Serialize cooperating tmux writers, sending only to a visibly empty prompt.
-- **today.py**（08-26 (100日前)）— **「今日やったこと」を、思い出さずに機械から作る。**
-- **weekly_inventory.sh**（10-08 (57日前)）— 日次の棚卸し。**毎日 01:15**。
-- **window.py**（08-27 (99日前)）— 委託先の「いまの窓」で、あとどれだけ投げられるかを返す。
-- **after_full.py**（10-08 (57日前)）— 今日の満充電（charge-cycle）が終わって、100% まで入ったら、node3 を ON にする。2026-10-08（本人の依頼）。
-- **ask_llm.py**（09-02 (93日前)）— アトリエの LLM に投げる。**Fugu が止まっているときの代役。**
-- **bakeoff.py**（08-30 (96日前)）— ローカルのモデルを、**実際の仕事**で比べる。おもちゃの質問では決めない。
-- **bench_local.py**（09-02 (93日前)）— 同じ入力・同じ指示を複数のローカルモデルへ投げ、Fugu の出力と並べる。
-- **build_desks.py**（11-25 (9日前)）— 担当デスクの静的ページ。DESKS_ROOT（既定 ~/hub/desks）から読む。
-- **build_diary.py**（10-12 (53日前)）— build_diary.py - 日記Markdownファイルを1枚の静的HTMLにまとめるスクリプト。
-- **build_ef_soc_history.py**（11-22 (12日前)）— Build compact 24h/72h 3-SOC history summary (own, shown, BMS actSoc) for /d/ecoflow.html.
-- **build_llm.py**（11-28 (6日前)）— ローカル LLM 状況ページ（cu 成績・台帳 DOSSIER・ベンチ・電源/GPU状態）の静的 HTML 生成器。
-- **build_magi.py**（09-28 (67日前)）— AIマルチエージェント稼働管制盤（MAGI）の生成スクリプト。 limits.py から各AIの残量・枠を取得し、magi.html と magi-summary.json を出力する。
-- **build_notes.py**（10-13 (52日前)）— 「考え事」のページを作る。Markdown の覚え書きを、人が読みやすい1枚の HTML にまとめる。2026-10-13。
-- **build_outsource.py**（10-12 (53日前)）— build_outsource.py - AIへの「外注」実績を集計して単一の静的HTMLを生成するスクリプト
-- **build_portfolio.py**（09-28 (67日前)）— Google スプレッドシート「お金2026」から資産データを取得し、 portfolio.html と portfolio-summary.json を生成する。
-- **build_power.py**（09-02 (93日前)）— 集めた JSON から、電源まわりの状態ページを書く。**集める側とは分ける。**
-- **build_queue.py**（10-17 (48日前)）— wake/build_queue.py - キュー（後回しの仕事）を1枚の静的 HTML にする生成器。
-- **charge_cheap.py**（10-01 (64日前)）— ポタ電を**安い時間だけ充電する**。
-- **charge_cycle.py**（10-08 (57日前)）— EcoFlow を、2回に分けて充電し、入った Wh（node1）を測る。2026-10-07（本人: 「2でちょっと入れたら3かな」）。
-- **charge_day_compare.py**（11-08 (26日前)）— 「今日の残りの安い枠」と「明日の安い枠」を比べて、スマホへ知らせる。充電を今日やるか明日へ回すかの判断材料。2026-10-12。
-- **charge_mode.py**（09-02 (93日前)）— 充電の自動制御と、人の停止指示の境界を管理する。
-- **charge_plan.py**（10-01 (64日前)）— **その日の安い連続枠を先に押さえる。** 反応的な判定の手前に置く。
-- **charge_to.py**（10-10 (56日前)）— EcoFlow を、指定の時刻に node1 で入れ、画面の SOC が目標に届いたら止める（1回きり）。2026-10-09（本人の許可）。
-- **charge_watch.py**（09-30 (65日前)）— **ポタ電の充電が様子おかしいときにスマホへ知らせる。** ラズパイで10分ごと（charge-watch.timer）。
-- **check_tail_mutations.py**（10-19 (46日前)）— 試験を実際に壊した複製で実行し、操作/ファイルの副作用検査が落ちることを確認。
-- **collect_power.py**（11-08 (26日前)）— 電源まわりの状態を1つの JSON に集める。**描画はしない。**
-- **ctl_dryrun.py**（10-09 (56日前)）— node1 投入判定（v2.1 案）のドライラン。2026-10-09。**node1 も node3 も動かさない。記録だけ。**
-- **desk_direct.py**（11-25 (9日前)）— ラズパイの直通連絡を自宅の受け箱へ。PANEL_URL を設定して pull を実行。
-- **discharge_test.py**（10-07 (58日前)）— EcoFlow の放電試験を、自動で行う。2026-10-07（本人: 結果だけもらいたい）。
-- **ecoflow_ctl.py**（11-08 (26日前)）— EcoFlow を、SOC 30〜70% に保ちつつ、安い枠で入れる制御（v1）。2026-10-08（本人の方針）。
-- **ecoflow_screen.py**（10-08 (57日前)）— EcoFlow アプリの画面（Redmi、家の LAN の無線 adb）から、SOC と電力を読む。2026-10-07（本人: SOC の監視を滑らかに）。
-- **ef_12v_idle_test.py**（11-23 (11日前)）— 12V 口（CAR）の入切を繰り返して、無負荷待機 X と時間変化を見る（本人 11/23「LED入ってるころからも含めて何回も。20時から26時くらいまで、CARのON/OFF」）。
-- **ef_ac_watch.py**（10-27 (38日前)）— EF の AC が、壁なしで長く入ったままなら知らせる（切らない）。2026-10-27。 本人「小松菜観察するのに入れて、きり忘れました」→「お願いします」。
-- **ef_acchg_after_full.py**（10-15 (50日前)）— 満充電になったら、AC 充電の上限を 100W に落とす。2026-10-15。 本人「安い枠でいったんフル充電までしてから引き始めるのを待ちましょう」（13:00 に落とす予約をやめて、満充電を待つ形に変更）。
-- **ef_battery_mode.py**（11-02 (32日前)）— EF を「壁を切って、電池だけ」で動かす間の世話。2026-10-13（11/02 息つぎ廃止）。
-- **ef_battery_r.py**（10-19 (46日前)）— 電流が急に変わった瞬間の電圧の跳ねから、電池の内部抵抗を出す。2026-10-19。 前 = 変化の直前 5 秒の中央、後 = 変化から 5〜15 秒の中央。|ΔI| ≥ 1.5A のものだけ。
-- **ef_battery_windows.py**（10-19 (46日前)）— 電池の中の損失を電圧で見る。5分区間ごとに 平均電流・平均電圧・remainCap（BMS の数え値 mAh）・その変化・∫I dt を出す。2026-10-19。
-- **ef_bottom_halfcycle.py**（11-24 (10日前)）— 底まで出し切ったあと、100Wh だけ入れて100Wh だけ出す（1周）。2026-11-24 本人「なくなったら100wh分だけ1周しよう」。
-- **ef_burn.py**（10-14 (51日前)）— EF を底まで使い切る運転で、空になるのが遅すぎるとき、壁（node1）をしばらく切って減りを速める。2026-10-14。 本人「node1を切るくらいの調整はしてほしいね。12時に0を目指してください。」
-- **ef_calib.py**（10-19 (46日前)）— EF 電流のゼロ点補正。設定は import 時に一度だけ読み、充電を＋とする。
-- **ef_cam_light.py**（10-26 (39日前)）— 小松菜カメラの撮影に合わせて、EF の AC（白いバーライト）を点ける。2026-10-26。 本人「発色がめっちゃいいのでカメラON⇒ACライトONにしましょうか」「リレーはとりあえずいいよ」。
-- **ef_car_full_off.py**（11-18 (16日前)）— 12V 口（CAR）を、ポタ電が自分で入力を絞りきったら切る。2026-11-18。 本人「明日が安い場合もポタ電は自分で０に量を絞るまで入れ続けてください」。
-- **ef_car_watch.py**（12-02 (2日前)）— wake/ef_car_watch.py - 12V 口（car）の状態と出力を30秒ごとに監視・記録する。
-- **ef_charge_tail.py**（11-08 (26日前)）— 延長充電の価格・期限判定。機器への入出力は行わない。
-- **ef_charge_with_car.sh**（11-04 (30日前)）— AC充電開始/停止と12Vポタ電（imuto）充電の連動スクリプト 本人指示 2026-11-04「AC充電するときは、ポタ電も一緒に充電しといて」
-- **ef_cost.py**（11-26 (8日前)）— Moving-average battery purchase cost; local logs only, standard library only.
-- **ef_cycle_eff.py**（10-19 (46日前)）— Rest-voltage battery round-trip estimator (standard library only).
-- **ef_endgame.py**（10-19 (46日前)）— 満タン近くの終盤: 1分ごとの 最高セル電圧・電流（補正後）・入力・上限・表示。2026-10-19。
-- **ef_fit_offset.py**（10-19 (46日前)）— 
-- **ef_floor_guard.py**（10-21 (44日前)）— EF の残量が床を切ったら、壁を入れて床の少し上まで入れる見張り。1回きりの予約用。2026-10-21。 本人 10/21「すこし割っていいですよ。
-- **ef_ir.py**（10-12 (53日前)）— EF の内部抵抗を、充放電が切れた瞬間の段差から出して残す。2026-10-12（本人「足しましょう」）。
-- **ef_led_schedule.py**（10-30 (35日前)）— 栽培 LED の時間割。EF の USB 出力（dc）を、毎日 05:00〜21:00 だけ入れる。2026-10-12（本人が「b」＝16時間を選んだ）。
-- **ef_ledger.py**（10-19 (46日前)）— EF（DELTA Max）のエネルギーの帳簿。生ログから「入った・出た・電池に残った・消えた」を積み上げる。2026-10-13。
-- **ef_low_guard.py**（11-16 (18日前)）— EF を低い上限で底まで使う間の見張り。2026-10-13。 本人「明日に安い枠を0でむかえられるように」「そのやり方で進めましょう」 （壁はつないだまま底まで使い、0 に着いたらその場で 100% まで充電を始める）…
-- **ef_minutes.py**（10-19 (46日前)）— ef-raw（電池の電圧・電流 ~1秒）と ef-rec（入力・出力・残量 ~5秒）を1分ごとにそろえて CSV に出す。2026-10-19。
-- **ef_morning_guard.sh**（10-27 (38日前)）— 安い枠の前の朝に、1回きりの予約から呼ぶ見張り。2026-10-27。 本人「それで行きましょ」（10:00 に自前 2〜3% で着く計画）。壁は切ってあり、上限10では ef_low_guard も助けない。
-- **ef_morning_start.py**（11-25 (9日前)）— 底で落ちた EF を壁で起こし、起きたら枠充電を始める（2026-11-25 本人「その方針でいいですよ」）。
-- **ef_night_100wh.py**（11-24 (10日前)）— 深夜の 100Wh 充電（1200W）。2026-11-24 本人「深夜の100wh1サイクルOKです」「130（01:30）の枠で1200Wで100Wh入れられたら十分、ピッタリじゃなくていい」。
-- **ef_night_pairs.py**（10-19 (46日前)）— 夜の目印を固定しない版: 夜ごとの休みの区間（|I|<0.3A、大きな電流から 90 分以上）の中で、 相手の夜の目印（その夜の最後）と同じ電圧になった瞬間を探して組にする。2026-10-19。
-- **ef_own.py**（10-26 (39日前)）— 自前残量の共通読み口。容量・補正には手を加えず、180秒以内の計測を使う。
-- **ef_pace.py**（10-13 (52日前)）— EF を底まで使い切る運転で、「空になる時刻」をねらいに合わせる。2026-10-13。 本人「1130に0を目指して消費していきましょう」。
-- **ef_push_gate.py**（11-09 (25日前)）— 念押し充電をやるかどうかを、翌日の安い枠を見て決める。2026-11-09。 本人 11/9「入りきっていなかったときの念押し充電ですが、翌日のやすい枠を見てやるかどうか決めましょう。」
-- **ef_set_once.py**（11-02 (32日前)）— EF の設定を1つだけ変えて、効いたことを確かめ、結果をスマホへ知らせる。予約（systemd-run）から呼ぶ用。2026-10-12。
-- **ef_silence_watch.py**（10-19 (46日前)）— EF 記録の無音・復旧を1回ずつ通知する（user timer から5分ごとに実行）。
-- **ef_slot_charge.py**（11-19 (15日前)）— いちばん安い30分だけ壁(node1)を入れて、AC充電で入れきる。2026-10-16。 本人「案Bで。必要電力は一番安い30分で入れきりたい。AC入力上限は変えていいっすよ。」
-- **ef_slot_guard.py**（12-02 (2日前)）— 充電枠内の壁合計1500W超過ガードと、自前99%到達後のEF較正(taper2-vlim.json)を自動で行う台本。
-- **ef_slot_watch.py**（10-23 (42日前)）— wake/ef_slot_watch.py - 枠の充電（ef_slot_charge.py start）の途中経過を5分ごとに見る。2026-10-17。
-- **ef_soc.py**（11-26 (8日前)）— Independent EF energy SOC. Standard library only; never imports device controls.
-- **ef_soc_tick.sh**（11-26 (8日前)）— 自前の EF 残量（ef_soc.py）を1分ごとに進め、最新の1行 JSON を ~/atelier-lab/ef-soc.json に置く。2026-10-22。
-- **ef_state.py**（10-13 (52日前)）— ef-recorder が書く ~/atelier-lab/ef-state.json を読む（他の道具から共通で）。2026-10-09。
-- **ef_tail_guard.py**（11-23 (11日前)）— 壁充電の延長の見張り。2026-11-17 本人「壁から引く量が100W以下であること＆1430まで、本当の充電終了までtaperを停めないで」。 毎分 systemd タイマーから呼ばれる（一時ユニット）。
-- **ef_taper.py**（11-01 (33日前)）— wake/ef_taper.py - 満タン近くで、壁からの充電をなめらかに絞る。2026-10-17（本人「はい」）。
-- **ef_taper2.py**（11-23 (11日前)）— 60秒の端子電圧PI制御。既定は見るだけ。実機での検証は未実施。
-- **energy.py**（10-01 (64日前)）— **LLM PC が1つの作業で食った電力量を測る。** 2026-10-01、本人「LLM PC、作業ごとの消費電力記録してる？」
-- **fetch_fonts.py**（09-27 (68日前)）— 入口と操作盤のフォントを Google Fonts から取ってきて、ラズパイで配れる形にする。
-- **guard_soc_10.py**（11-03 (31日前)）— 10% 割れセーフティガード（2026-11-03 本人指示「10パー切ったらAC入れてね」）。
-- **hold_encodes.py**（10-31 (34日前)）— 録画エンコを、ある時刻まで新しく始めさせない。2026-10-31。 本人「とりあえず積みタスク無いならエンコしてもらおう」→ 枠の途中から回すが、13:40 に PC を落とす（llm-pc-off）ので、 落とす前に…
-- **if_wall.py**（11-06 (28日前)）— 壁（node1）から EF に電圧が来ているときだけ、後ろのコマンドを走らせる。2026-11-06。 11/6 22:35 ラズパイが落ちた（imuto の電池切れの疑い）。
-- **install-matter-home.sh**（08-30 (96日前)）— **自宅側の Matter コントローラ。** アトリエで通した手順をそのまま持ってくる。
-- **install-matter.sh**（08-30 (96日前)）— ラズパイに Matter のコントローラを入れる。**まず「起動するか」だけを確かめる。**
-- **install-pi.sh**（08-30 (96日前)）— アトリエのラズパイに「起こす係」を仕込む。**Tailscale が載った後に、自宅から1回流す。**
-- **kuroko_guardian.py**（09-29 (66日前)）— kuroko_guardian.py クロコさんのtmuxセッション（claude:0.0）を監視し、 承認待ち（Allow/Approve/y/n等）が発生した場合に安全に承認を入れて最後まで走り切らせるウォッチャー。
-- **led_makeup.py**（11-09 (25日前)）— 栽培 LED が消えていた分を、その日の夜に足す。2026-11-09。 本人 11/9「止まってた時間分、夜の日照時間を足しましょう。
-- **led_makeup_night.py**（11-14 (20日前)）— 昼に電池切れで LED が消えた分を、夜の充電が始まってから取り返す。2026-11-14。 本人 11/14「今日早めに切れてしまって、足りなかった分は充電が始まったら取り返しましょう。
-- **llm_drain_watch.py**（10-31 (34日前)）— LLM PC を EF の電池で回し、明朝の枠に自前残量 TARGET% で着くところで落とす。2026-10-30。 本人「平均100W消費する計算で明日5％で9時を迎えられるように消費しましょう」。
-- **llm_idle_off.py**（12-04 (今日)）— LLM PC idle watchdog. Install as a user timer; --dry-run never writes files.
-- **llm_pc_lock.py**（11-29 (5日前)）— LLM PC 占有札（排他ロック）の管理。
-- **llm_pc_power.py**（12-01 (3日前)）— アトリエの LLM PC を EF の AC で入り切りする。2026-10-30。 本人「おこす仕組みはEF経由にします」「AC来たら起きる設定にしてる」。PC は EF の AC につないである（10/30 夜〜）。
-- **llm_slot_report.py**（11-29 (5日前)）— LLM PC 起動枠の消費電力 (ef-rec inv_out_w)・単価・[起動の回] 自動レポート生成。
-- **local_offload.py**（08-30 (96日前)）— `fugu_offload.py` の差し替え品。**同じ CLI で、アトリエのローカル LLM に投げる。**
-- **log_power.py**（11-08 (26日前)）— **プラグの電力を録り続ける。** 表示は後、記録が先。
-- **log_sensors.py**（10-07 (58日前)）— 温湿度をUSBメモリへ追記する。**1行1レコードのJSONL、日付ごとのファイル。**
-- **matter_commission.py**（10-29 (36日前)）— 共有コードを受け取って、プラグをうちのファブリックに迎える。
-- **matter_home.py**（08-30 (96日前)）— 自宅の Matter 機器を読む／操作する。**アトリエ用と同じ形で、宛先だけ違う。**
-- **matter_read.py**（08-30 (96日前)）— Matter でプラグから**電力を読む**。今日の最後の未確認事項。
-- **matter_toggle.py**（08-30 (96日前)）— プラグを入り切りして、電力が追随するかを見る。**10秒窓で。**
-- **matter_watch.py**（08-30 (96日前)）— プラグの電力を一定間隔で読み続ける。**変化の形を見るためのもの。**
-- **maxchg_steps.py**（10-12 (53日前)）— EF の充電上限（maxChg）を段階で上げて、「上限で本体が止まるか」を何度も見る試験。2026-10-12（本人の指示）。
-- **measure_drain.py**（09-02 (93日前)）— **ポタ電に繋がっている負荷を、充電の記録から測る。**
-- **mindsg_probe.py**（10-12 (53日前)）— EF の放電下限（minDsg）を残量より上へ上げると、再充電が始まるかを見る試験。2026-10-12（本人「まかせます」）。
-- **morning_brief.py**（10-28 (37日前)）— **朝の3行。** 録画・電気・キュー・気温から、今日いちばん気にすべき1つを選んで3行にする。
-- **node1_watch_tmp.py**（11-24 (10日前)）— 
-- **notify_failure.py**（09-30 (65日前)）— **systemd の仕事が失敗したらスマホに知らせる。** `OnFailure=notify-failure@%n.service` から呼ばれる。
-- **notify_kuroko_morning.sh**（09-29 (66日前)）— 
-- **notify_phone.py**（10-01 (65日前)）— **スマホに知らせる。** ラズパイの ntfy（Tailscale の中だけ）へ投げる。
-- **p300.py**（12-03 (1日前)）— アトリエの電源タップ Tapo P300(JP) を python-kasa（KLAP）で読む・入り切りする。2026-11-29。
-- **p300_cam_light.py**（11-29 (5日前)）— 小松菜カメラの撮影に合わせて、Tapo P300 の4番（撮影ライト）を入り切りする。2026-11-29。
-- **panel.py**（12-03 (1日前)）— ラズパイで配る操作盤。**tailnet の中からだけ見える。**
-- **plan_shadow_report.py**（09-27 (68日前)）— **並走ログを日ごとに比べる。** 同じ窓は一度だけ表示する。
-- **pota_calib_watch.py**（12-02 (2日前)）— ポタ電 100% 較正（pota_soc の full_reset）完了または EF 床保護ライン到達で CAR を止める台本。
-- **psrun.sh**（08-29 (97日前)）— アトリエの Windows で PowerShell を走らせる。
-- **publish_pages.py**（11-29 (5日前)）— 自宅PCで作ったページを、ラズパイの入口（panel.py の /d/）へ送る。
-- **pull.py**（08-30 (96日前)）— アトリエの Ollama にモデルを落とさせる。**API 経由。SSH の子にしない。**
-- **queue.py**（11-29 (5日前)）— 
-- **queue_web.py**（10-17 (48日前)）— wake/queue_web.py - キューのページのチェックボックスを受ける小さな口。2026-10-17（本人「作っちゃって」）。
-- **release_discharge_load.py**（10-07 (58日前)）— 放電試験の負荷（queue/hold の「放電負荷」ジョブ）を、pending へ放す。2026-10-07。
-- **replay_taper2.py**（11-16 (18日前)）— 提供ログだけで同一モデルに旧指令/改版指令を再生。外部接続なし。
-- **restore_ef_units.sh**（12-03 (1日前)）— 再起動で消える一時ユニット（EF と RAPL）（systemd-run 製）を作り直す。2026-10-20、メモリ増設の再起動の前に控えた。
-- **run_control_tests.py**（10-26 (39日前)）— フォルダ内だけで試験。ネットワーク・外部プロセス・外への書き込みを禁止。
-- **sleep_guard.py**（10-31 (34日前)）— **番犬。誰も使っていない LLM PC を寝かせる。**
-- **sleep_llm.py**（10-13 (53日前)）— **LLM PC を寝かせて、本当に寝たことを電力で確かめる。**
-- **soc.py**（09-27 (68日前)）— ポタ電の残量を、**満充電からの距離**で追う。
-- **soc_est.py**（10-10 (55日前)）— EcoFlow の SOC を、入出力の積算から推定し続ける（v1）。2026-10-08（本人の依頼）。
-- **soc_guard.py**（10-08 (57日前)）— EcoFlow の SOC が 1% 以下になったら、node1 を 1分だけ ON にして、補充電する。2026-10-07（本人の依頼）。
-- **sweep_notice.py**（10-12 (53日前)）— 翌日に「実質20円を切る枠」があったら、前日のうちにスマホへ知らせる。2026-10-12（本人「翌日がそういう日だったら通知してください」）。
-- **switch_sim.py**（11-08 (26日前)）— **PC の電源を壁とポタ電で切り替えたら、いくら浮くか。** 買う前に机上で回す。
-- **test_build_diary.py**（10-12 (53日前)）— test_build_diary.py - build_diary.py の単体テスト
-- **test_build_notes.py**（10-13 (52日前)）— 
-- **test_build_outsource.py**（10-12 (53日前)）— test_build_outsource.py - build_outsource.py の単体テスト (unittest)
-- **test_build_queue.py**（09-02 (93日前)）— wake/test_build_queue.py - build_queue.py の単体テスト。
-- **test_charge_cheap_mode.py**（09-05 (90日前)）— 
-- **test_charge_day_compare.py**（10-13 (52日前)）— 
-- **test_charge_mode.py**（09-02 (93日前)）— 
-- **test_charge_plan.py**（10-01 (64日前)）— charge_plan の判定を、値段表を作って確かめる。
-- **test_charge_plan_boundary.py**（09-02 (93日前)）— charge_plan の時刻コード境界を仕様の期待値で検証する。
-- **test_charge_plan_horizon.py**（09-27 (68日前)）— **日をまたぐ先読みと、本番へ影響しない並走を確かめる。**
-- **test_charge_watch.py**（09-30 (65日前)）— **充電の見張りが、言うべきときに1回だけ言う。** 2026-09-30。
-- **test_ef_battery_mode.py**（11-02 (32日前)）— 
-- **test_ef_burn.py**（10-14 (51日前)）— 
-- **test_ef_calib.py**（10-19 (46日前)）— 設定の異常系と、補正が積算・出力へ一度だけ届くことを確認する。
-- **test_ef_cam_light.py**（10-26 (39日前)）— ef_cam_light の試験。実機には触らない。 python3 test_ef_cam_light.py
-- **test_ef_car_watch.py**（12-02 (2日前)）— Tests & copy-fire verification for ef_car_watch.py.
-- **test_ef_cost.py**（11-26 (8日前)）— Synthetic accounting, price boundary, data gaps and incremental persistence.
-- **test_ef_cycle_eff.py**（10-19 (46日前)）— End-to-end synthetic battery tests. All temporary files stay in this workspace.
-- **test_ef_ir.py**（10-12 (53日前)）— ef_ir.py の検査。合成した生ログで、段差の拾い方と棄権の条件を見る。 python3 -B -m unittest test_ef_ir -v
-- **test_ef_led_schedule.py**（10-30 (35日前)）— 
-- **test_ef_low_guard.py**（11-16 (18日前)）— 
-- **test_ef_own_controls.py**（11-02 (32日前)）— 自前SOCの分岐と副作用。すべてフォルダ内の合成ファイル・偽の機器で試験する。
-- **test_ef_pace.py**（10-13 (52日前)）— 
-- **test_ef_set_once.py**（11-02 (32日前)）— 
-- **test_ef_silence_watch.py**（10-19 (46日前)）— 
-- **test_ef_slot_charge.py**（11-19 (15日前)）— 
-- **test_ef_slot_guard.py**（12-02 (2日前)）— Tests for ef_slot_guard.py.
-- **test_ef_slot_watch.py**（10-17 (48日前)）— wake/test_ef_slot_watch.py - ef_slot_watch.py の試験（合成の記録で、出力の増減・遅れ・満充電を確かめる）。
-- **test_ef_soc.py**（11-26 (8日前)）— Deterministic synthetic tests; fixtures and subprocesses stay in this folder.
-- **test_ef_soc_history.py**（11-22 (12日前)）— 
-- **test_ef_soc_incremental.py**（11-26 (8日前)）— Incremental/corruption/crash tests using only isolated workspace copies.
-- **test_ef_tail.py**（10-19 (46日前)）— 実機の入口は全て差し替え、CSV・記録ファイルを含むmainの副作用を検査。
-- **test_ef_taper.py**（11-01 (33日前)）— 
-- **test_ef_taper2.py**（11-16 (18日前)）— オフライン試験。python3 -B test_ef_taper2.py --mutations で写しを破壊検査。
-- **test_energy.py**（10-01 (64日前)）— LLM PC の作業ごとの電力量（energy.py と、キューへの記録）。2026-10-01
-- **test_hub_tiles.py**（12-01 (3日前)）— 
-- **test_llm_idle_off.py**（12-04 (今日)）— Offline tests: subprocess, HTTP and socket boundaries are all mocked.
-- **test_llm_pc_power.py**（12-01 (3日前)）— 実機には接続せず起動判定と失敗通知を検証する。
-- **test_llm_scaffold.py**（11-29 (5日前)）— 承認 1〜4（占有札・壁確認起床・枠後レポート・price_lines.json・llm.html 公開）の単体テストとわざと落とす確認。
-- **test_morning_brief.py**（10-12 (53日前)）— **朝の3行の検査。** LLM の答えに事実に無い数字が混ざったら、機械の版に落ちること。
-- **test_morning_brief_paths.py**（10-28 (37日前)）— Check real main() log side effects without calling any external service.
-- **test_p300.py**（12-03 (1日前)）— P300（EF の壁を node1 から付け替えた電源タップ）の検査。2026-11-29。
-- **test_p300_cam_light.py**（11-29 (5日前)）— p300_cam_light の試験。実機には触らない。 python3 test_p300_cam_light.py
-- **test_panel_charge_control.py**（09-02 (93日前)）— 
-- **test_panel_climate_now.py**（10-12 (53日前)）— 入口（/api/hub）に出す室温。読めないときに 0℃ を出さないこと。2026-10-12
-- **test_panel_ef.py**（10-11 (54日前)）— 
-- **test_panel_ef_guard.py**（10-13 (52日前)）— 
-- **test_panel_redirect.py**（11-30 (5日前)）— ラズパイの見るページは PC の閲覧専用へ 302 で送る。操作盤・API・映像は送らない。2026-11-29
-- **test_panel_summaries.py**（09-27 (68日前)）— **自宅PCが送る要点（<名>-summary.json）を、名前の約束だけで /api/hub に載せる。**
-- **test_pota_calib_watch.py**（12-02 (2日前)）— Tests for pota_calib_watch.py.
-- **test_publish_pages_skip.py**（10-11 (54日前)）— 
-- **test_queue_order.py**（09-30 (65日前)）— キューの順番: **電力の大きい順、同じなら積んだ順**（2026-09-30 本人「一番安い枠を一番消費電力でかい作業に」）
-- **test_queue_run.py**（11-03 (31日前)）— キューの「出力を読む」と「この時刻より前はやらない」。2026-10-13。
-- **test_queue_web.py**（10-17 (48日前)）— wake/test_queue_web.py - queue_web.py（キューのチェックボックスの受け口）の試験。
-- **test_sleep_llm.py**（10-13 (53日前)）— 
-- **test_soc.py**（09-27 (68日前)）— 
-- **test_sweep_notice.py**（10-12 (53日前)）— sweep_notice.py の検査。 python3 -B -m unittest test_sweep_notice -v
-- **test_tail_guard_bat.py**（11-18 (16日前)）— 
-- **todo_push.py**（10-08 (57日前)）— やりかけ（キューの human）の上位を、ボタンつきの通知でスマホへ送る。2026-10-08。
-- **todo_sync.py**（10-08 (57日前)）— 通知のボタン（やった／あとで／要らない）の記録を、ラズパイから取り寄せて、キューへ適用する。2026-10-08。
-- **verify_ef_taper_mutations.py**（10-29 (36日前)）— 写しを一時フォルダに作り、意図した故障を回帰試験が検出することを確認する。 実機操作は各単体試験の偽物だけ。元の実装ファイルは書き換えない。
-- **vlim_stage.py**（11-23 (11日前)）— 11/23 試験: taper2 の V_LIM を段階的に上げる係（毎分）。本人「段階的に上げるの賛成」「その配分で」「元に戻す条件は入れなくていい。挙動を観察」。
-- **vram.py**（08-30 (96日前)）— 11GB に「モデル」と「文脈」をどう配分するかを見る。
-- **waker.py**（08-30 (96日前)）— アトリエのラズパイで10分ごとに走らせる。**読んで、投げるだけ。**
-- **watch_volt.sh**（08-30 (96日前)）— ラズパイの電圧不足を記録し続ける。**「どのくらいでだめになるか」を測る** （2026-08-30、本人が電源をそのままにして様子を見ると決めた）。
-- **write_wake.py**（10-31 (34日前)）— 自宅で走らせる。**「LLM PC を起こしてほしいか」だけを書く。**
-- **zh_daily.py**（10-24 (41日前)）— **朝の3行に混ぜる中国語1行。** 2026-10-24 本人「毎朝の内容に混ぜて反復して見せられたら色々だんだん覚えるかも」。
-- **atelier_when.py**（08-17 (109日前)）— 「いつアトリエで作業するか」「栽培棚をいつ点けるか」を実データで
-- **battery_eta.py**（08-23 (103日前)）— PC を常にポタ電の AC 出力で動かす（パススルー無し）構成を、 往復効率を振って通しでシミュレーションする。
-- **battery_policy.py**（08-23 (103日前)）— 方針:「高い時間帯に壁から取らない。その時間は SOC100 で迎える」
-- **battery_worth.py**（08-31 (95日前)）— **電池でピークを避けると、月いくら浮くか。** 容量ごとに出す。
-- **best_window.py**（11-08 (26日前)）— **明日の一番安い時間帯**を出す。前日の午後に翌日分が揃うので言える。
-- **breakeven.py**（08-23 (103日前)）— ポタ電で常時起動 PC を賄うときの損益分岐（往復効率）を出す。
-- **build_dashboard.py**（08-27 (99日前)）— denki.html に埋め込む集計を作り直す。
-- **capacity.py**（08-30 (96日前)）— ポタ電の容量について、**分かっていることだけ**を書く。
-- **cheap_now.py**（11-29 (5日前)）— **いま動かしてよい値段か**を返す。重い処理の前に叩く。
-- **grow_light.py**（11-08 (26日前)）— 育成灯をポタ電経由で回したとき、いくらになるか。
-- **inverter.py**（08-30 (96日前)）— ポタ電のインバータのアイドルを実測から年額に直し、裁定に効く形で出す。
-- **jepx.py**（10-31 (34日前)）— JEPX スポット価格(中国エリア)を取ってきて、安いコマを出す。
-- **llm_pc.py**（08-30 (96日前)）— LocalLLM の PC の運用を、実測値で比べる。
-- **load_shift.py**（08-23 (103日前)）— 処理内容(計算)を安い時間に寄せたときの取り分。
-- **peakshift.py**（08-27 (100日前)）— ピークシフターの設計: 電池が要る負荷 / 要らない負荷 の切り分け
-- **plan_vs_react.py**（08-31 (95日前)）— **「安いから入れる」と「安い枠を選んで入れる」で、いくら違うか。**
-- **pota_take.py**（08-27 (100日前)）— ポタ電の充電窓の取り分を、現実的な比較相手で出し直す。
-- **price_lines.py**（11-28 (6日前)）— アトリエの「安い」の線を2本返す。元の数字は price_lines.json だけに置く。
-- **refresh.sh**（10-24 (41日前)）— 価格を取り直し、**そのままダッシュボードも作り直す。**
-- **shift_queue.py**（08-26 (100日前)）— 締切つきのジョブを、安い時間帯に落として実行する。
-- **standby.py**（08-29 (97日前)）— ポタ電の待機損失を、実測から年額に直して、裁定の取り分と比べる。
-- **terasel_check.py**（08-17 (109日前)）— TERASEL 損益分岐リファレンスの閾値を実データに当てる
-- **threshold.py**（08-30 (96日前)）— 「安い時間」の条件を、**通る割合**と**トークン単価**の両方で比べる。
-- **today_battery.py**（08-27 (100日前)）— 今日(08-27)の実価格で、ポタ電を挟む意味があるか確かめる。
-- **when_cheap.py**（08-27 (100日前)）— 毎日の最安2時間が、いつ来ているか。月ごとに分けて数える。
-- **xformula_sim.py**（10-09 (56日前)）— node1 投入判定式（v2 / v2.1）を、2026 年のコマ価格で通しシミュレーションする。2026-10-09。
-- **build_fridge.py**（08-27 (100日前)）— 冷蔵庫のダッシュボード用データを作り、fridge.html に流し込む。
-- **charge.py**（08-20 (106日前)）— ピークシフター — 充電部分だけ。
-- **monitor.py**（08-29 (97日前)）— プラグの電力を一定間隔で記録するだけ。制御はしない。
-- **monitor_tapo.py**（08-28 (98日前)）— スマートプラグの電力を記録する（tapo 実装）。制御はしない。
-- **phone_temp.py**（08-21 (105日前)）— USB で繋いだ Android から温度を読む。室温計が来るまでの代用。
-- **plug.py**（08-20 (106日前)）— スマートプラグの薄い層。
-- **schedule.py**（08-20 (106日前)）— 翌日の最安窓を、プラグ自身のスケジュールに書き込む。
-- **setup_plug.py**（08-20 (106日前)）— プラグの初期設定。**冪等**なので何度流してもよい。
-- **temp.py**（08-20 (106日前)）— 外気温を記録する。冷蔵庫の消費と突き合わせるため。
-- **watch_plug.py**（08-29 (97日前)）— プラグが起きたら、通る道を全部試す。**挿した瞬間を捕まえる。**
-- **fugu_offload.py**（08-26 (100日前)）— fugu_offload — Claude(実装エージェント)が機械的な下請けを Fugu base に外注するための CLI。
+- **adapters.py**（08-26 (101日前)）— サービスごとの読み取り。**ここだけがサービスに依存する。**
+- **agy_safe.sh**（12-01 (4日前)）— アングラさん(Antigravity CLI = agy)を、**書き込みを作業フォルダだけに限って**起動する。2026-10-06。
+- **agy_usage.sh**（09-04 (92日前)）— **agy(Antigravity CLI)の残り枠を見る。** headless(-p)には /usage が無いので、 対話セッションへパイプで1コマンドだけ流して終わらせる（2026-09-04 に確認した手）。
+- **ai_status.py**（10-06 (60日前)）— 各 AI が「いま何をしていて、何が宙に浮いているか」を MQTT に貼る。週次の棚卸しが読む。
+- **ai_weekly.py**（10-06 (60日前)）— 週次の棚卸し。各 AI が MQTT(ai/<話題>/status) に貼った状態と、機械が拾える事実を1ページにまとめる。
+- **analyze_export.py**（08-25 (102日前)）— 書き出しの**形式**を Fugu に分析させる。中身は送らない。
+- **ask_resident.py**（11-18 (18日前)）— Ask the resident Claude via tmux and wait for a correlated inbox reply.
+- **batch_index.py**（08-26 (101日前)）— 選んだ会話にだけ議事録を作る。**全部はやらない。**
+- **build_inventory.py**（09-02 (94日前)）— **「できたもの」の目録を、道具そのものから生成する。**
+- **catalog.py**（08-26 (101日前)）— 会話の**目次**を作る。3段の一番上。
+- **claude_usage.py**（08-22 (105日前)）— Claude Code の消費トークンを、トランスクリプトから集計する。
+- **codex_safe.sh**（12-05 (今日)）— Codex（コデちゃん）を、**書き込みを作業フォルダだけに限って**起動する。2026-10-02。
+- **context_cost.py**（08-26 (101日前)）— **文脈に入れたものが、その後いくらかかり続けるか**を実測する。
+- **convo.py**（08-26 (101日前)）— 会話ログの中間形式。仕様は ../FORMAT.md。
+- **daily.sh**（08-26 (101日前)）— 定期タスクを走らせ、**成功したら印を置く。**
+- **daily_log.sh**（10-20 (46日前)）— **前日分の log 記事が無ければ、Claude を headless で起こして書かせる。**
+- **describe_artifacts.py**（08-22 (105日前)）— Drive の成果物に一行説明を付ける。中身を少しだけ見て、Fugu に書かせる。
+- **diary_dump.py**（10-11 (55日前)）— 会話の記録（Claude Code の jsonl）から、**指定した日（JST）のやりとりだけ**を、読める文字に起こす。2026-10-11。
+- **diary_hook.py**（10-20 (46日前)）— Stop / PreCompact 用の非同期日記フック。設定と運用上の選択は REPORT.md を参照。
+- **diary_inject.py**（10-12 (54日前)）— **直近の日記の「決」と見出しを、セッションの最初と compact のあとに差し込む。** UserPromptSubmit フック用。2026-10-11。
+- **diary_nightly.sh**（10-11 (55日前)）— 昨日（または指定日）の会話の記録から、Codex（heavy）に日記の下書きを作らせて inbox に置く。2026-10-11。
+- **digest.py**（08-27 (101日前)）— 今夜のコミットを、リポジトリごとにまとめる。
+- **distill.py**（09-17 (79日前)）— **大きなログを、Claude へ渡す前に縮める。** 機械で削り、残りをローカル LLM に要約させる。
+- **drafts_server.py**（10-20 (46日前)）— 記事の下書き（~/hub/drafts/）を、スマホから Tailscale 越しに読むためのページ。2026-10-20。
+- **drive_manifest.py**（08-22 (105日前)）— Drive にある成果物の目録を作る。実体は動かさない。
+- **dump_session.py**（08-27 (100日前)）— Claude Code のトランスクリプトから会話をテキストに起こす。要約しない。
+- **extract_convo.py**（08-17 (110日前)）— Codex の rollout jsonl から会話だけを抜く。要約しない。落とすのはノイズだけ。
+- **fence_emphasis.py**（08-27 (100日前)）— コード塊(```)の中に markdown の強調が残っていないか探す。
+- **fill_index.py**（08-30 (97日前)）— 索引の**穴を埋める**。取り込みのときに落ちたものを後から拾い直す。
+- **find_plug.py**（08-28 (99日前)）— プラグを LAN から探す。**IP が変わっても MAC で見つける。**
+- **fugu_perf.py**（08-27 (101日前)）— Fugu の応答特性を、手元の UsageRecord だけから測る。外注はしない。
+- **handoff.py**（09-02 (94日前)）— **申し送りの「今の事実」を、手書きから生成に変える。**
+- **inbox.py**（11-18 (18日前)）— File-based inbox CLI for asynchronous messages between agents/tools.
+- **inbox_watch.py**（10-08 (58日前)）— inbox/ に置かれた会話ログを、索引まで自動で仕上げる。
+- **index_chats.py**（09-18 (78日前)）— **Claude.ai から書き出した会話ログに、機械が引ける索引を付ける。**
+- **inject_pending.py**（08-30 (97日前)）— **次に人が喋ったときに、置き手紙を1回だけ渡す。**
+- **inspect_export.py**（08-25 (102日前)）— 書き出し(claude.ai / ChatGPT)の中身を、形式を仮定せずに報告する。
+- **inventory.py**（09-02 (94日前)）— **Skill / サブエージェント / フック / 常駐サービスの棚卸し。**
+- **limits.py**（11-30 (5日前)）— Claude / Codex / Antigravity の枠の残りを1画面に並べる。
+- **link_articles.py**（09-17 (79日前)）— **記事どうしのリンク候補を出す。** 書き込みはしない。提案だけを出す。
+- **make_index.py**（08-30 (97日前)）— 会話ログを塊に割り、各塊の索引を Fugu(base) に作らせる。
+- **notify.py**（08-31 (96日前)）— **次に人が喋ったときに伝えたいことを、置き手紙に足す。**
+- **offload_keep.py**（08-31 (96日前)）— **外注の入力と出力を残す。後から別の相手に同じ問いを投げられるように。**
+- **offload_log.py**（08-30 (97日前)）— **外注を1本の台帳に落とす。Fugu もローカルも同じ行に。**
+- **offload_stat.py**（08-30 (97日前)）— **外注の効果を読む。** `offload.jsonl` だけを見る。外注はしない。
+- **outsource_log.py**（10-11 (55日前)）— 外注（Codex・アングラ）を1回呼ぶたびに、1行を `.stamps/outsource.jsonl` へ追記する。2026-10-11。
+- **path_deps.py**（08-27 (100日前)）— 道具が cwd に依存しているかを数える。
+- **postcompact_inject.py**（08-30 (97日前)）— compact の直後に、`precompact_snapshot.py` が残した1枚を読み戻す。
+- **precompact_snapshot.py**（10-18 (48日前)）— compact の直前に、**機械で分かる状態だけ**を1枚に落とす。
+- **prep_workdir.sh**（10-18 (48日前)）— 外注（コデ・アングラ）の作業フォルダを用意する。2026-10-18。 prep_workdir.sh <名前> [写すもの...] → ~/codex-work/<名前>/ を作り、写すものをコピーし、git init…
+- **quarantine_index.py**（08-27 (100日前)）— ゲートに掛かる索引を .rejected へ退避する。**消さない。**
+- **read_gate.py**（08-22 (105日前)）— 重い読み込み(inbox の索引など)をやってよいタイミングかを判定する。
+- **recall.py**（08-26 (101日前)）— **作る前に探す。** 過去の会話・記録・決定を横断して引く。
+- **reception_inject.py**（11-21 (14日前)）— 常駐（cwd が Tamorian7.com）の発言ごとに受付の一言を差し込む。2026-11-21。dream など他の場所では黙る。
+- **rederive.py**（08-26 (101日前)）— compact で失った文脈の「見える影」を測る。
+- **register_diary_hook.py**（10-20 (46日前)）— 日記のフック（diary_hook.py）を ~/.claude/settings.json の Stop と PreCompact に登録する。**本人が打つ用。** 2026-10-20。
+- **render_inventory.py**（08-31 (96日前)）— 目録を1枚の HTML にする。**集める側（build_inventory）と分ける。**
+- **restart_resident_after_agy.sh**（11-22 (13日前)）— 常駐の窓(既定 sonnet:0.0)を、アングラの作業が終わってから再起動する。2026-11-22 本人「sh作っておいて、アングラの計算が返ってきたらこのセッションを再起動して」。
+- **rewrite_past.sh**（10-18 (48日前)）— **枠が余ったときだけ、過去の log 記事を別の執筆者に書き直させ、案として別の場所に置く。** 2026-10-06 本人了承。
+- **route.py**（09-03 (94日前)）— **どこへ投げるかを1箇所で決める。** いままでこの場所が無かった。
+- **safe_write.py**（08-26 (101日前)）— 導出ファイルを**黙って縮ませない**書き出し。
+- **save_claude_token.sh**（11-29 (6日前)）— claude setup-token で出た長期トークンを、画面にも会話にも出さずに保存する。2026-11-29。 本人 11/29「今やりましょう」（ログインが 12/02 までに切れうる警告。
+- **seed_filter.py**（08-27 (101日前)）— 候補199件を Fugu に判定させる。**「他人の成果か、ただの語か」だけ。**
+- **skill_gather.py**（09-02 (94日前)）— Skill を foundation に集め、~/.claude/skills/ からリンクを張る。
+- **skill_log.py**（08-27 (100日前)）— Skill が呼ばれるたびに1行残す。フックから叩かれる。
+- **skill_map.py**（08-27 (100日前)）— **Skill がどこに何個あるか**を、置き場所をまたいで一覧にする。
+- **skill_usage.py**（10-02 (64日前)）— **Skill がどれだけ呼ばれたか**を、会話記録（~/.claude/projects/*/*.jsonl）から数える。
+- **slice_talk.py**（08-31 (96日前)）— **会話ログから「喋った部分」だけを切り出し、秘密を洗って外注に渡す。**
+- **start-chat.sh**（08-17 (110日前)）— fugu-lab の chat アプリを起動する。外注を JSONL に記録させるために要る。 ポートは fugu_offload.py の既定 (8150) に合わせる。README の 8137 とは食い違っている。
+- **state_files.py**（08-27 (100日前)）— 「状態を書いたファイル」が手元にいくつあるかを数える。
+- **state_stale.py**（09-02 (94日前)）— **STATE.md が古びたら、ネタ帳へ1行積む。** 本人には催促しない。
+- **streak_nudge.py**（11-21 (14日前)）— Tamorian7.com の本体が道具を5回続けて使ったら振り分けを促す。
+- **switch_model.sh**（11-21 (14日前)）— 常駐の窓（既定 sonnet:0.0）のモデルを切り替える。2026-11-21 受付を Sonnet にした（本人「いいですわよん」）。
+- **sync_drive.sh**（08-26 (101日前)）— Google Drive の受け渡しフォルダを inbox へ落とす。
+- **term_inject.py**（10-11 (55日前)）— **発言に用語集の語が出たら、その語の定義だけを差し込む。** UserPromptSubmit フック用。2026-10-11。
+- **test_diary_dump.py**（10-11 (55日前)）— 
+- **test_diary_hook.py**（10-20 (46日前)）— 外部コマンドは必ず偽物。作業場内に作った一時領域以外には書かない。
+- **test_diary_inject.py**（10-12 (54日前)）— 
+- **test_inbox.py**（11-18 (18日前)）— Tests for inbox.py using temporary directories only.
+- **test_route.py**（09-03 (94日前)）— 振り分けの試験。**今日 手でやった判断を、実装が再現できるか。**
+- **test_term_inject.py**（10-11 (55日前)）— 
+- **test_tmux_say.py**（11-27 (8日前)）— All subprocesses are forbidden; exercise capture -> decision -> send effects.
+- **tmux_say.py**（11-27 (8日前)）— Serialize cooperating tmux writers, sending only to a visibly empty prompt.
+- **today.py**（08-26 (101日前)）— **「今日やったこと」を、思い出さずに機械から作る。**
+- **weekly_inventory.sh**（10-08 (58日前)）— 日次の棚卸し。**毎日 01:15**。
+- **window.py**（08-27 (100日前)）— 委託先の「いまの窓」で、あとどれだけ投げられるかを返す。
+- **after_full.py**（10-08 (58日前)）— 今日の満充電（charge-cycle）が終わって、100% まで入ったら、node3 を ON にする。2026-10-08（本人の依頼）。
+- **ask_llm.py**（09-02 (94日前)）— アトリエの LLM に投げる。**Fugu が止まっているときの代役。**
+- **bakeoff.py**（08-30 (97日前)）— ローカルのモデルを、**実際の仕事**で比べる。おもちゃの質問では決めない。
+- **bench_local.py**（09-02 (94日前)）— 同じ入力・同じ指示を複数のローカルモデルへ投げ、Fugu の出力と並べる。
+- **build_desks.py**（11-25 (10日前)）— 担当デスクの静的ページ。DESKS_ROOT（既定 ~/hub/desks）から読む。
+- **build_diary.py**（10-12 (54日前)）— build_diary.py - 日記Markdownファイルを1枚の静的HTMLにまとめるスクリプト。
+- **build_ef_soc_history.py**（11-22 (13日前)）— Build compact 24h/72h 3-SOC history summary (own, shown, BMS actSoc) for /d/ecoflow.html.
+- **build_llm.py**（11-28 (7日前)）— ローカル LLM 状況ページ（cu 成績・台帳 DOSSIER・ベンチ・電源/GPU状態）の静的 HTML 生成器。
+- **build_magi.py**（09-28 (68日前)）— AIマルチエージェント稼働管制盤（MAGI）の生成スクリプト。 limits.py から各AIの残量・枠を取得し、magi.html と magi-summary.json を出力する。
+- **build_notes.py**（10-13 (53日前)）— 「考え事」のページを作る。Markdown の覚え書きを、人が読みやすい1枚の HTML にまとめる。2026-10-13。
+- **build_outsource.py**（10-12 (54日前)）— build_outsource.py - AIへの「外注」実績を集計して単一の静的HTMLを生成するスクリプト
+- **build_portfolio.py**（09-28 (68日前)）— Google スプレッドシート「お金2026」から資産データを取得し、 portfolio.html と portfolio-summary.json を生成する。
+- **build_power.py**（09-02 (94日前)）— 集めた JSON から、電源まわりの状態ページを書く。**集める側とは分ける。**
+- **build_queue.py**（10-17 (49日前)）— wake/build_queue.py - キュー（後回しの仕事）を1枚の静的 HTML にする生成器。
+- **charge_cheap.py**（10-01 (65日前)）— ポタ電を**安い時間だけ充電する**。
+- **charge_cycle.py**（10-08 (58日前)）— EcoFlow を、2回に分けて充電し、入った Wh（node1）を測る。2026-10-07（本人: 「2でちょっと入れたら3かな」）。
+- **charge_day_compare.py**（11-08 (27日前)）— 「今日の残りの安い枠」と「明日の安い枠」を比べて、スマホへ知らせる。充電を今日やるか明日へ回すかの判断材料。2026-10-12。
+- **charge_mode.py**（09-02 (94日前)）— 充電の自動制御と、人の停止指示の境界を管理する。
+- **charge_plan.py**（10-01 (65日前)）— **その日の安い連続枠を先に押さえる。** 反応的な判定の手前に置く。
+- **charge_to.py**（10-10 (57日前)）— EcoFlow を、指定の時刻に node1 で入れ、画面の SOC が目標に届いたら止める（1回きり）。2026-10-09（本人の許可）。
+- **charge_watch.py**（09-30 (66日前)）— **ポタ電の充電が様子おかしいときにスマホへ知らせる。** ラズパイで10分ごと（charge-watch.timer）。
+- **check_tail_mutations.py**（10-19 (47日前)）— 試験を実際に壊した複製で実行し、操作/ファイルの副作用検査が落ちることを確認。
+- **collect_power.py**（11-08 (27日前)）— 電源まわりの状態を1つの JSON に集める。**描画はしない。**
+- **ctl_dryrun.py**（10-09 (57日前)）— node1 投入判定（v2.1 案）のドライラン。2026-10-09。**node1 も node3 も動かさない。記録だけ。**
+- **desk_direct.py**（11-25 (10日前)）— ラズパイの直通連絡を自宅の受け箱へ。PANEL_URL を設定して pull を実行。
+- **discharge_test.py**（10-07 (59日前)）— EcoFlow の放電試験を、自動で行う。2026-10-07（本人: 結果だけもらいたい）。
+- **ecoflow_ctl.py**（11-08 (27日前)）— EcoFlow を、SOC 30〜70% に保ちつつ、安い枠で入れる制御（v1）。2026-10-08（本人の方針）。
+- **ecoflow_screen.py**（10-08 (58日前)）— EcoFlow アプリの画面（Redmi、家の LAN の無線 adb）から、SOC と電力を読む。2026-10-07（本人: SOC の監視を滑らかに）。
+- **ef_12v_idle_test.py**（11-23 (12日前)）— 12V 口（CAR）の入切を繰り返して、無負荷待機 X と時間変化を見る（本人 11/23「LED入ってるころからも含めて何回も。20時から26時くらいまで、CARのON/OFF」）。
+- **ef_ac_watch.py**（10-27 (39日前)）— EF の AC が、壁なしで長く入ったままなら知らせる（切らない）。2026-10-27。 本人「小松菜観察するのに入れて、きり忘れました」→「お願いします」。
+- **ef_acchg_after_full.py**（10-15 (51日前)）— 満充電になったら、AC 充電の上限を 100W に落とす。2026-10-15。 本人「安い枠でいったんフル充電までしてから引き始めるのを待ちましょう」（13:00 に落とす予約をやめて、満充電を待つ形に変更）。
+- **ef_battery_mode.py**（11-02 (33日前)）— EF を「壁を切って、電池だけ」で動かす間の世話。2026-10-13（11/02 息つぎ廃止）。
+- **ef_battery_r.py**（10-19 (47日前)）— 電流が急に変わった瞬間の電圧の跳ねから、電池の内部抵抗を出す。2026-10-19。 前 = 変化の直前 5 秒の中央、後 = 変化から 5〜15 秒の中央。|ΔI| ≥ 1.5A のものだけ。
+- **ef_battery_windows.py**（10-19 (47日前)）— 電池の中の損失を電圧で見る。5分区間ごとに 平均電流・平均電圧・remainCap（BMS の数え値 mAh）・その変化・∫I dt を出す。2026-10-19。
+- **ef_bottom_halfcycle.py**（11-24 (11日前)）— 底まで出し切ったあと、100Wh だけ入れて100Wh だけ出す（1周）。2026-11-24 本人「なくなったら100wh分だけ1周しよう」。
+- **ef_burn.py**（10-14 (52日前)）— EF を底まで使い切る運転で、空になるのが遅すぎるとき、壁（node1）をしばらく切って減りを速める。2026-10-14。 本人「node1を切るくらいの調整はしてほしいね。12時に0を目指してください。」
+- **ef_calib.py**（10-19 (47日前)）— EF 電流のゼロ点補正。設定は import 時に一度だけ読み、充電を＋とする。
+- **ef_cam_light.py**（10-26 (40日前)）— 小松菜カメラの撮影に合わせて、EF の AC（白いバーライト）を点ける。2026-10-26。 本人「発色がめっちゃいいのでカメラON⇒ACライトONにしましょうか」「リレーはとりあえずいいよ」。
+- **ef_car_full_off.py**（11-18 (17日前)）— 12V 口（CAR）を、ポタ電が自分で入力を絞りきったら切る。2026-11-18。 本人「明日が安い場合もポタ電は自分で０に量を絞るまで入れ続けてください」。
+- **ef_car_watch.py**（12-02 (3日前)）— wake/ef_car_watch.py - 12V 口（car）の状態と出力を30秒ごとに監視・記録する。
+- **ef_charge_tail.py**（11-08 (27日前)）— 延長充電の価格・期限判定。機器への入出力は行わない。
+- **ef_charge_with_car.sh**（11-04 (31日前)）— AC充電開始/停止と12Vポタ電（imuto）充電の連動スクリプト 本人指示 2026-11-04「AC充電するときは、ポタ電も一緒に充電しといて」
+- **ef_cost.py**（11-26 (9日前)）— Moving-average battery purchase cost; local logs only, standard library only.
+- **ef_cycle_eff.py**（10-19 (47日前)）— Rest-voltage battery round-trip estimator (standard library only).
+- **ef_endgame.py**（10-19 (47日前)）— 満タン近くの終盤: 1分ごとの 最高セル電圧・電流（補正後）・入力・上限・表示。2026-10-19。
+- **ef_fit_offset.py**（10-19 (47日前)）— 
+- **ef_floor_guard.py**（10-21 (45日前)）— EF の残量が床を切ったら、壁を入れて床の少し上まで入れる見張り。1回きりの予約用。2026-10-21。 本人 10/21「すこし割っていいですよ。
+- **ef_forecast.py**（12-05 (今日)）— Offline EF forecasts and append-only, versioned forecast/actual accounting.
+- **ef_ir.py**（10-12 (54日前)）— EF の内部抵抗を、充放電が切れた瞬間の段差から出して残す。2026-10-12（本人「足しましょう」）。
+- **ef_led_schedule.py**（10-30 (36日前)）— 栽培 LED の時間割。EF の USB 出力（dc）を、毎日 05:00〜21:00 だけ入れる。2026-10-12（本人が「b」＝16時間を選んだ）。
+- **ef_ledger.py**（10-19 (47日前)）— EF（DELTA Max）のエネルギーの帳簿。生ログから「入った・出た・電池に残った・消えた」を積み上げる。2026-10-13。
+- **ef_low_guard.py**（11-16 (19日前)）— EF を低い上限で底まで使う間の見張り。2026-10-13。 本人「明日に安い枠を0でむかえられるように」「そのやり方で進めましょう」 （壁はつないだまま底まで使い、0 に着いたらその場で 100% まで充電を始める）…
+- **ef_minutes.py**（10-19 (47日前)）— ef-raw（電池の電圧・電流 ~1秒）と ef-rec（入力・出力・残量 ~5秒）を1分ごとにそろえて CSV に出す。2026-10-19。
+- **ef_morning_guard.sh**（10-27 (39日前)）— 安い枠の前の朝に、1回きりの予約から呼ぶ見張り。2026-10-27。 本人「それで行きましょ」（10:00 に自前 2〜3% で着く計画）。壁は切ってあり、上限10では ef_low_guard も助けない。
+- **ef_morning_start.py**（11-25 (10日前)）— 底で落ちた EF を壁で起こし、起きたら枠充電を始める（2026-11-25 本人「その方針でいいですよ」）。
+- **ef_night_100wh.py**（11-24 (11日前)）— 深夜の 100Wh 充電（1200W）。2026-11-24 本人「深夜の100wh1サイクルOKです」「130（01:30）の枠で1200Wで100Wh入れられたら十分、ピッタリじゃなくていい」。
+- **ef_night_pairs.py**（10-19 (47日前)）— 夜の目印を固定しない版: 夜ごとの休みの区間（|I|<0.3A、大きな電流から 90 分以上）の中で、 相手の夜の目印（その夜の最後）と同じ電圧になった瞬間を探して組にする。2026-10-19。
+- **ef_own.py**（10-26 (40日前)）— 自前残量の共通読み口。容量・補正には手を加えず、180秒以内の計測を使う。
+- **ef_pace.py**（10-13 (53日前)）— EF を底まで使い切る運転で、「空になる時刻」をねらいに合わせる。2026-10-13。 本人「1130に0を目指して消費していきましょう」。
+- **ef_push_gate.py**（11-09 (26日前)）— 念押し充電をやるかどうかを、翌日の安い枠を見て決める。2026-11-09。 本人 11/9「入りきっていなかったときの念押し充電ですが、翌日のやすい枠を見てやるかどうか決めましょう。」
+- **ef_set_once.py**（11-02 (33日前)）— EF の設定を1つだけ変えて、効いたことを確かめ、結果をスマホへ知らせる。予約（systemd-run）から呼ぶ用。2026-10-12。
+- **ef_silence_watch.py**（10-19 (47日前)）— EF 記録の無音・復旧を1回ずつ通知する（user timer から5分ごとに実行）。
+- **ef_slot_charge.py**（11-19 (16日前)）— いちばん安い30分だけ壁(node1)を入れて、AC充電で入れきる。2026-10-16。 本人「案Bで。必要電力は一番安い30分で入れきりたい。AC入力上限は変えていいっすよ。」
+- **ef_slot_guard.py**（12-02 (3日前)）— 充電枠内の壁合計1500W超過ガードと、自前99%到達後のEF較正(taper2-vlim.json)を自動で行う台本。
+- **ef_slot_watch.py**（10-23 (43日前)）— wake/ef_slot_watch.py - 枠の充電（ef_slot_charge.py start）の途中経過を5分ごとに見る。2026-10-17。
+- **ef_soc.py**（11-26 (9日前)）— Independent EF energy SOC. Standard library only; never imports device controls.
+- **ef_soc_tick.sh**（11-26 (9日前)）— 自前の EF 残量（ef_soc.py）を1分ごとに進め、最新の1行 JSON を ~/atelier-lab/ef-soc.json に置く。2026-10-22。
+- **ef_state.py**（10-13 (53日前)）— ef-recorder が書く ~/atelier-lab/ef-state.json を読む（他の道具から共通で）。2026-10-09。
+- **ef_tail_guard.py**（11-23 (12日前)）— 壁充電の延長の見張り。2026-11-17 本人「壁から引く量が100W以下であること＆1430まで、本当の充電終了までtaperを停めないで」。 毎分 systemd タイマーから呼ばれる（一時ユニット）。
+- **ef_taper.py**（11-01 (34日前)）— wake/ef_taper.py - 満タン近くで、壁からの充電をなめらかに絞る。2026-10-17（本人「はい」）。
+- **ef_taper2.py**（11-23 (12日前)）— 60秒の端子電圧PI制御。既定は見るだけ。実機での検証は未実施。
+- **energy.py**（10-01 (65日前)）— **LLM PC が1つの作業で食った電力量を測る。** 2026-10-01、本人「LLM PC、作業ごとの消費電力記録してる？」
+- **fetch_fonts.py**（09-27 (69日前)）— 入口と操作盤のフォントを Google Fonts から取ってきて、ラズパイで配れる形にする。
+- **guard_soc_10.py**（11-03 (32日前)）— 10% 割れセーフティガード（2026-11-03 本人指示「10パー切ったらAC入れてね」）。
+- **hold_encodes.py**（10-31 (35日前)）— 録画エンコを、ある時刻まで新しく始めさせない。2026-10-31。 本人「とりあえず積みタスク無いならエンコしてもらおう」→ 枠の途中から回すが、13:40 に PC を落とす（llm-pc-off）ので、 落とす前に…
+- **if_wall.py**（11-06 (29日前)）— 壁（node1）から EF に電圧が来ているときだけ、後ろのコマンドを走らせる。2026-11-06。 11/6 22:35 ラズパイが落ちた（imuto の電池切れの疑い）。
+- **install-matter-home.sh**（08-30 (97日前)）— **自宅側の Matter コントローラ。** アトリエで通した手順をそのまま持ってくる。
+- **install-matter.sh**（08-30 (97日前)）— ラズパイに Matter のコントローラを入れる。**まず「起動するか」だけを確かめる。**
+- **install-pi.sh**（08-30 (97日前)）— アトリエのラズパイに「起こす係」を仕込む。**Tailscale が載った後に、自宅から1回流す。**
+- **kuroko_guardian.py**（09-29 (67日前)）— kuroko_guardian.py クロコさんのtmuxセッション（claude:0.0）を監視し、 承認待ち（Allow/Approve/y/n等）が発生した場合に安全に承認を入れて最後まで走り切らせるウォッチャー。
+- **led_makeup.py**（11-09 (26日前)）— 栽培 LED が消えていた分を、その日の夜に足す。2026-11-09。 本人 11/9「止まってた時間分、夜の日照時間を足しましょう。
+- **led_makeup_night.py**（11-14 (21日前)）— 昼に電池切れで LED が消えた分を、夜の充電が始まってから取り返す。2026-11-14。 本人 11/14「今日早めに切れてしまって、足りなかった分は充電が始まったら取り返しましょう。
+- **llm_drain_watch.py**（10-31 (35日前)）— LLM PC を EF の電池で回し、明朝の枠に自前残量 TARGET% で着くところで落とす。2026-10-30。 本人「平均100W消費する計算で明日5％で9時を迎えられるように消費しましょう」。
+- **llm_idle_off.py**（12-04 (1日前)）— LLM PC idle watchdog. Install as a user timer; --dry-run never writes files.
+- **llm_pc_lock.py**（11-29 (6日前)）— LLM PC 占有札（排他ロック）の管理。
+- **llm_pc_power.py**（12-01 (4日前)）— アトリエの LLM PC を EF の AC で入り切りする。2026-10-30。 本人「おこす仕組みはEF経由にします」「AC来たら起きる設定にしてる」。PC は EF の AC につないである（10/30 夜〜）。
+- **llm_slot_report.py**（11-29 (6日前)）— LLM PC 起動枠の消費電力 (ef-rec inv_out_w)・単価・[起動の回] 自動レポート生成。
+- **local_offload.py**（08-30 (97日前)）— `fugu_offload.py` の差し替え品。**同じ CLI で、アトリエのローカル LLM に投げる。**
+- **log_power.py**（11-08 (27日前)）— **プラグの電力を録り続ける。** 表示は後、記録が先。
+- **log_sensors.py**（10-07 (59日前)）— 温湿度をUSBメモリへ追記する。**1行1レコードのJSONL、日付ごとのファイル。**
+- **matter_commission.py**（10-29 (37日前)）— 共有コードを受け取って、プラグをうちのファブリックに迎える。
+- **matter_home.py**（08-30 (97日前)）— 自宅の Matter 機器を読む／操作する。**アトリエ用と同じ形で、宛先だけ違う。**
+- **matter_read.py**（08-30 (97日前)）— Matter でプラグから**電力を読む**。今日の最後の未確認事項。
+- **matter_toggle.py**（08-30 (97日前)）— プラグを入り切りして、電力が追随するかを見る。**10秒窓で。**
+- **matter_watch.py**（08-30 (97日前)）— プラグの電力を一定間隔で読み続ける。**変化の形を見るためのもの。**
+- **maxchg_steps.py**（10-12 (54日前)）— EF の充電上限（maxChg）を段階で上げて、「上限で本体が止まるか」を何度も見る試験。2026-10-12（本人の指示）。
+- **measure_drain.py**（09-02 (94日前)）— **ポタ電に繋がっている負荷を、充電の記録から測る。**
+- **mindsg_probe.py**（10-12 (54日前)）— EF の放電下限（minDsg）を残量より上へ上げると、再充電が始まるかを見る試験。2026-10-12（本人「まかせます」）。
+- **morning_brief.py**（10-28 (38日前)）— **朝の3行。** 録画・電気・キュー・気温から、今日いちばん気にすべき1つを選んで3行にする。
+- **node1_watch_tmp.py**（11-24 (11日前)）— 
+- **notify_failure.py**（09-30 (66日前)）— **systemd の仕事が失敗したらスマホに知らせる。** `OnFailure=notify-failure@%n.service` から呼ばれる。
+- **notify_kuroko_morning.sh**（09-29 (67日前)）— 
+- **notify_phone.py**（10-01 (66日前)）— **スマホに知らせる。** ラズパイの ntfy（Tailscale の中だけ）へ投げる。
+- **p300.py**（12-03 (2日前)）— アトリエの電源タップ Tapo P300(JP) を python-kasa（KLAP）で読む・入り切りする。2026-11-29。
+- **p300_cam_light.py**（11-29 (6日前)）— 小松菜カメラの撮影に合わせて、Tapo P300 の4番（撮影ライト）を入り切りする。2026-11-29。
+- **panel.py**（12-05 (今日)）— ラズパイで配る操作盤。**tailnet の中からだけ見える。**
+- **plan_shadow_report.py**（09-27 (69日前)）— **並走ログを日ごとに比べる。** 同じ窓は一度だけ表示する。
+- **pota_calib_watch.py**（12-02 (3日前)）— ポタ電 100% 較正（pota_soc の full_reset）完了または EF 床保護ライン到達で CAR を止める台本。
+- **psrun.sh**（08-29 (98日前)）— アトリエの Windows で PowerShell を走らせる。
+- **publish_pages.py**（11-29 (6日前)）— 自宅PCで作ったページを、ラズパイの入口（panel.py の /d/）へ送る。
+- **pull.py**（08-30 (97日前)）— アトリエの Ollama にモデルを落とさせる。**API 経由。SSH の子にしない。**
+- **queue.py**（11-29 (6日前)）— 
+- **queue_web.py**（10-17 (49日前)）— wake/queue_web.py - キューのページのチェックボックスを受ける小さな口。2026-10-17（本人「作っちゃって」）。
+- **release_discharge_load.py**（10-07 (59日前)）— 放電試験の負荷（queue/hold の「放電負荷」ジョブ）を、pending へ放す。2026-10-07。
+- **replay_taper2.py**（11-16 (19日前)）— 提供ログだけで同一モデルに旧指令/改版指令を再生。外部接続なし。
+- **restore_ef_units.sh**（12-03 (2日前)）— 再起動で消える一時ユニット（EF と RAPL）（systemd-run 製）を作り直す。2026-10-20、メモリ増設の再起動の前に控えた。
+- **run_control_tests.py**（10-26 (40日前)）— フォルダ内だけで試験。ネットワーク・外部プロセス・外への書き込みを禁止。
+- **sleep_guard.py**（10-31 (35日前)）— **番犬。誰も使っていない LLM PC を寝かせる。**
+- **sleep_llm.py**（10-13 (54日前)）— **LLM PC を寝かせて、本当に寝たことを電力で確かめる。**
+- **soc.py**（09-27 (69日前)）— ポタ電の残量を、**満充電からの距離**で追う。
+- **soc_est.py**（10-10 (56日前)）— EcoFlow の SOC を、入出力の積算から推定し続ける（v1）。2026-10-08（本人の依頼）。
+- **soc_guard.py**（10-08 (58日前)）— EcoFlow の SOC が 1% 以下になったら、node1 を 1分だけ ON にして、補充電する。2026-10-07（本人の依頼）。
+- **sweep_notice.py**（10-12 (54日前)）— 翌日に「実質20円を切る枠」があったら、前日のうちにスマホへ知らせる。2026-10-12（本人「翌日がそういう日だったら通知してください」）。
+- **switch_sim.py**（11-08 (27日前)）— **PC の電源を壁とポタ電で切り替えたら、いくら浮くか。** 買う前に机上で回す。
+- **test_build_diary.py**（10-12 (54日前)）— test_build_diary.py - build_diary.py の単体テスト
+- **test_build_notes.py**（10-13 (53日前)）— 
+- **test_build_outsource.py**（10-12 (54日前)）— test_build_outsource.py - build_outsource.py の単体テスト (unittest)
+- **test_build_queue.py**（09-02 (94日前)）— wake/test_build_queue.py - build_queue.py の単体テスト。
+- **test_charge_cheap_mode.py**（09-05 (91日前)）— 
+- **test_charge_day_compare.py**（10-13 (53日前)）— 
+- **test_charge_mode.py**（09-02 (94日前)）— 
+- **test_charge_plan.py**（10-01 (65日前)）— charge_plan の判定を、値段表を作って確かめる。
+- **test_charge_plan_boundary.py**（09-02 (94日前)）— charge_plan の時刻コード境界を仕様の期待値で検証する。
+- **test_charge_plan_horizon.py**（09-27 (69日前)）— **日をまたぐ先読みと、本番へ影響しない並走を確かめる。**
+- **test_charge_watch.py**（09-30 (66日前)）— **充電の見張りが、言うべきときに1回だけ言う。** 2026-09-30。
+- **test_ef_battery_mode.py**（11-02 (33日前)）— 
+- **test_ef_burn.py**（10-14 (52日前)）— 
+- **test_ef_calib.py**（10-19 (47日前)）— 設定の異常系と、補正が積算・出力へ一度だけ届くことを確認する。
+- **test_ef_cam_light.py**（10-26 (40日前)）— ef_cam_light の試験。実機には触らない。 python3 test_ef_cam_light.py
+- **test_ef_car_watch.py**（12-02 (3日前)）— Tests & copy-fire verification for ef_car_watch.py.
+- **test_ef_cost.py**（11-26 (9日前)）— Synthetic accounting, price boundary, data gaps and incremental persistence.
+- **test_ef_cycle_eff.py**（10-19 (47日前)）— End-to-end synthetic battery tests. All temporary files stay in this workspace.
+- **test_ef_ir.py**（10-12 (54日前)）— ef_ir.py の検査。合成した生ログで、段差の拾い方と棄権の条件を見る。 python3 -B -m unittest test_ef_ir -v
+- **test_ef_led_schedule.py**（10-30 (36日前)）— 
+- **test_ef_low_guard.py**（11-16 (19日前)）— 
+- **test_ef_own_controls.py**（11-02 (33日前)）— 自前SOCの分岐と副作用。すべてフォルダ内の合成ファイル・偽の機器で試験する。
+- **test_ef_pace.py**（10-13 (53日前)）— 
+- **test_ef_set_once.py**（11-02 (33日前)）— 
+- **test_ef_silence_watch.py**（10-19 (47日前)）— 
+- **test_ef_slot_charge.py**（11-19 (16日前)）— 
+- **test_ef_slot_guard.py**（12-02 (3日前)）— Tests for ef_slot_guard.py.
+- **test_ef_slot_watch.py**（10-17 (49日前)）— wake/test_ef_slot_watch.py - ef_slot_watch.py の試験（合成の記録で、出力の増減・遅れ・満充電を確かめる）。
+- **test_ef_soc.py**（11-26 (9日前)）— Deterministic synthetic tests; fixtures and subprocesses stay in this folder.
+- **test_ef_soc_history.py**（11-22 (13日前)）— 
+- **test_ef_soc_incremental.py**（11-26 (9日前)）— Incremental/corruption/crash tests using only isolated workspace copies.
+- **test_ef_tail.py**（10-19 (47日前)）— 実機の入口は全て差し替え、CSV・記録ファイルを含むmainの副作用を検査。
+- **test_ef_taper.py**（11-01 (34日前)）— 
+- **test_ef_taper2.py**（11-16 (19日前)）— オフライン試験。python3 -B test_ef_taper2.py --mutations で写しを破壊検査。
+- **test_energy.py**（10-01 (65日前)）— LLM PC の作業ごとの電力量（energy.py と、キューへの記録）。2026-10-01
+- **test_hub_tiles.py**（12-01 (4日前)）— 
+- **test_llm_idle_off.py**（12-04 (1日前)）— Offline tests: subprocess, HTTP and socket boundaries are all mocked.
+- **test_llm_pc_power.py**（12-01 (4日前)）— 実機には接続せず起動判定と失敗通知を検証する。
+- **test_llm_scaffold.py**（11-29 (6日前)）— 承認 1〜4（占有札・壁確認起床・枠後レポート・price_lines.json・llm.html 公開）の単体テストとわざと落とす確認。
+- **test_morning_brief.py**（10-12 (54日前)）— **朝の3行の検査。** LLM の答えに事実に無い数字が混ざったら、機械の版に落ちること。
+- **test_morning_brief_paths.py**（10-28 (38日前)）— Check real main() log side effects without calling any external service.
+- **test_p300.py**（12-03 (2日前)）— P300（EF の壁を node1 から付け替えた電源タップ）の検査。2026-11-29。
+- **test_p300_cam_light.py**（11-29 (6日前)）— p300_cam_light の試験。実機には触らない。 python3 test_p300_cam_light.py
+- **test_panel_charge_control.py**（09-02 (94日前)）— 
+- **test_panel_climate_now.py**（10-12 (54日前)）— 入口（/api/hub）に出す室温。読めないときに 0℃ を出さないこと。2026-10-12
+- **test_panel_ef.py**（10-11 (55日前)）— 
+- **test_panel_ef_guard.py**（10-13 (53日前)）— 
+- **test_panel_forecast.py**（12-05 (今日)）— 
+- **test_panel_redirect.py**（11-30 (6日前)）— ラズパイの見るページは PC の閲覧専用へ 302 で送る。操作盤・API・映像は送らない。2026-11-29
+- **test_panel_summaries.py**（09-27 (69日前)）— **自宅PCが送る要点（<名>-summary.json）を、名前の約束だけで /api/hub に載せる。**
+- **test_pota_calib_watch.py**（12-02 (3日前)）— Tests for pota_calib_watch.py.
+- **test_publish_pages_skip.py**（10-11 (55日前)）— 
+- **test_queue_order.py**（09-30 (66日前)）— キューの順番: **電力の大きい順、同じなら積んだ順**（2026-09-30 本人「一番安い枠を一番消費電力でかい作業に」）
+- **test_queue_run.py**（11-03 (32日前)）— キューの「出力を読む」と「この時刻より前はやらない」。2026-10-13。
+- **test_queue_web.py**（10-17 (49日前)）— wake/test_queue_web.py - queue_web.py（キューのチェックボックスの受け口）の試験。
+- **test_sleep_llm.py**（10-13 (54日前)）— 
+- **test_soc.py**（09-27 (69日前)）— 
+- **test_sweep_notice.py**（10-12 (54日前)）— sweep_notice.py の検査。 python3 -B -m unittest test_sweep_notice -v
+- **test_tail_guard_bat.py**（11-18 (17日前)）— 
+- **todo_push.py**（10-08 (58日前)）— やりかけ（キューの human）の上位を、ボタンつきの通知でスマホへ送る。2026-10-08。
+- **todo_sync.py**（10-08 (58日前)）— 通知のボタン（やった／あとで／要らない）の記録を、ラズパイから取り寄せて、キューへ適用する。2026-10-08。
+- **verify_ef_taper_mutations.py**（10-29 (37日前)）— 写しを一時フォルダに作り、意図した故障を回帰試験が検出することを確認する。 実機操作は各単体試験の偽物だけ。元の実装ファイルは書き換えない。
+- **vlim_stage.py**（11-23 (12日前)）— 11/23 試験: taper2 の V_LIM を段階的に上げる係（毎分）。本人「段階的に上げるの賛成」「その配分で」「元に戻す条件は入れなくていい。挙動を観察」。
+- **vram.py**（08-30 (97日前)）— 11GB に「モデル」と「文脈」をどう配分するかを見る。
+- **waker.py**（08-30 (97日前)）— アトリエのラズパイで10分ごとに走らせる。**読んで、投げるだけ。**
+- **watch_volt.sh**（08-30 (97日前)）— ラズパイの電圧不足を記録し続ける。**「どのくらいでだめになるか」を測る** （2026-08-30、本人が電源をそのままにして様子を見ると決めた）。
+- **write_wake.py**（10-31 (35日前)）— 自宅で走らせる。**「LLM PC を起こしてほしいか」だけを書く。**
+- **zh_daily.py**（10-24 (42日前)）— **朝の3行に混ぜる中国語1行。** 2026-10-24 本人「毎朝の内容に混ぜて反復して見せられたら色々だんだん覚えるかも」。
+- **atelier_when.py**（08-17 (110日前)）— 「いつアトリエで作業するか」「栽培棚をいつ点けるか」を実データで
+- **battery_eta.py**（08-23 (104日前)）— PC を常にポタ電の AC 出力で動かす（パススルー無し）構成を、 往復効率を振って通しでシミュレーションする。
+- **battery_policy.py**（08-23 (104日前)）— 方針:「高い時間帯に壁から取らない。その時間は SOC100 で迎える」
+- **battery_worth.py**（08-31 (96日前)）— **電池でピークを避けると、月いくら浮くか。** 容量ごとに出す。
+- **best_window.py**（11-08 (27日前)）— **明日の一番安い時間帯**を出す。前日の午後に翌日分が揃うので言える。
+- **breakeven.py**（08-23 (104日前)）— ポタ電で常時起動 PC を賄うときの損益分岐（往復効率）を出す。
+- **build_dashboard.py**（08-27 (100日前)）— denki.html に埋め込む集計を作り直す。
+- **capacity.py**（08-30 (97日前)）— ポタ電の容量について、**分かっていることだけ**を書く。
+- **cheap_now.py**（11-29 (6日前)）— **いま動かしてよい値段か**を返す。重い処理の前に叩く。
+- **grow_light.py**（11-08 (27日前)）— 育成灯をポタ電経由で回したとき、いくらになるか。
+- **inverter.py**（08-30 (97日前)）— ポタ電のインバータのアイドルを実測から年額に直し、裁定に効く形で出す。
+- **jepx.py**（10-31 (35日前)）— JEPX スポット価格(中国エリア)を取ってきて、安いコマを出す。
+- **llm_pc.py**（08-30 (97日前)）— LocalLLM の PC の運用を、実測値で比べる。
+- **load_shift.py**（08-23 (104日前)）— 処理内容(計算)を安い時間に寄せたときの取り分。
+- **peakshift.py**（08-27 (101日前)）— ピークシフターの設計: 電池が要る負荷 / 要らない負荷 の切り分け
+- **plan_vs_react.py**（08-31 (96日前)）— **「安いから入れる」と「安い枠を選んで入れる」で、いくら違うか。**
+- **pota_take.py**（08-27 (101日前)）— ポタ電の充電窓の取り分を、現実的な比較相手で出し直す。
+- **price_lines.py**（11-28 (7日前)）— アトリエの「安い」の線を2本返す。元の数字は price_lines.json だけに置く。
+- **refresh.sh**（10-24 (42日前)）— 価格を取り直し、**そのままダッシュボードも作り直す。**
+- **shift_queue.py**（08-26 (101日前)）— 締切つきのジョブを、安い時間帯に落として実行する。
+- **standby.py**（08-29 (98日前)）— ポタ電の待機損失を、実測から年額に直して、裁定の取り分と比べる。
+- **terasel_check.py**（08-17 (110日前)）— TERASEL 損益分岐リファレンスの閾値を実データに当てる
+- **threshold.py**（08-30 (97日前)）— 「安い時間」の条件を、**通る割合**と**トークン単価**の両方で比べる。
+- **today_battery.py**（08-27 (101日前)）— 今日(08-27)の実価格で、ポタ電を挟む意味があるか確かめる。
+- **when_cheap.py**（08-27 (101日前)）— 毎日の最安2時間が、いつ来ているか。月ごとに分けて数える。
+- **xformula_sim.py**（10-09 (57日前)）— node1 投入判定式（v2 / v2.1）を、2026 年のコマ価格で通しシミュレーションする。2026-10-09。
+- **build_fridge.py**（08-27 (101日前)）— 冷蔵庫のダッシュボード用データを作り、fridge.html に流し込む。
+- **charge.py**（08-20 (107日前)）— ピークシフター — 充電部分だけ。
+- **monitor.py**（08-29 (98日前)）— プラグの電力を一定間隔で記録するだけ。制御はしない。
+- **monitor_tapo.py**（08-28 (99日前)）— スマートプラグの電力を記録する（tapo 実装）。制御はしない。
+- **phone_temp.py**（08-21 (106日前)）— USB で繋いだ Android から温度を読む。室温計が来るまでの代用。
+- **plug.py**（08-20 (107日前)）— スマートプラグの薄い層。
+- **schedule.py**（08-20 (107日前)）— 翌日の最安窓を、プラグ自身のスケジュールに書き込む。
+- **setup_plug.py**（08-20 (107日前)）— プラグの初期設定。**冪等**なので何度流してもよい。
+- **temp.py**（08-20 (107日前)）— 外気温を記録する。冷蔵庫の消費と突き合わせるため。
+- **watch_plug.py**（08-29 (98日前)）— プラグが起きたら、通る道を全部試す。**挿した瞬間を捕まえる。**
+- **fugu_offload.py**（08-26 (101日前)）— fugu_offload — Claude(実装エージェント)が機械的な下請けを Fugu base に外注するための CLI。
 
-## 常駐（systemd --user）  (141)
+## 常駐（systemd --user）  (145)
 
 - **ai-weekly.service**（自宅・定期実行(本体)・手動・timer駆動）— 週次の棚卸し（AI の状態＋機械が拾える事実）をまとめてスマホに知らせる
 - **ai-weekly.timer**（自宅・定期実行・手動・active）— 週次の棚卸し（水曜 21:00）。木曜 01:00 の AI 使用量の週の区切りの直前
@@ -415,6 +417,8 @@
 - **ef-led-schedule.timer**（自宅・定期実行・手動・active）— 栽培 LED の時間割を10分ごとに合わせる
 - **ef-low-guard.service**（自宅・定期実行(本体)・手動・timer駆動）— EF を低い上限で底まで使う間の見張り（空になったら充電を始めて AC を入れ直す／底で入れ直しが始まらなければ上限を上げる）
 - **ef-low-guard.timer**（自宅・定期実行・手動・inactive）— EF の底の見張りを2分ごとに（上限が20以下のときだけ働く。ほかの道具の「毎時ちょうど」とずらして30秒）  **← 動いていない**
+- **ef-pota-soc.service**（自宅・定期実行(本体)・手動・timer駆動）— /usr/bin/python3 /home/morita-ryoichi/atelier-lab/pota_soc.py tick
+- **ef-pota-soc.timer**（自宅・定期実行・手動・active）— /usr/bin/python3 /home/morita-ryoichi/atelier-lab/pota_soc.py tick
 - **ef-recorder.service**（自宅・サーバ・自動起動・active）— EcoFlow 状態の記録（MQTT・読み取りのみ）
 - **ef-silence-watch.service**（自宅・定期実行(本体)・手動・timer駆動）— EF の記録の無音と復旧をスマホへ通知する
 - **ef-silence-watch.timer**（自宅・定期実行・手動・active）— EF の記録を5分ごとに確認する
@@ -422,6 +426,8 @@
 - **ef-soc.timer**（自宅・定期実行・手動・active）— EF の自前の残量を1分ごとに
 - **ef-taper.service**（自宅・定期実行(本体)・手動・timer駆動）— EF の充電の仕上げ（最高セル電圧で絞る・v3・実機へ書く）
 - **ef-taper.timer**（自宅・定期実行・手動・inactive）— EF の充電の仕上げを30秒ごとに（:15 と :45）  **← 動いていない**
+- **ef-taper2.service**（自宅・定期実行(本体)・手動・timer駆動）— /usr/bin/python3 /home/morita-ryoichi/atelier-lab/wake/ef_taper2.py --lab /home/morita-ryoichi/atelier-lab --apply
+- **ef-taper2.timer**（自宅・定期実行・手動・active）— /usr/bin/python3 /home/morita-ryoichi/atelier-lab/wake/ef_taper2.py --lab /home/morita-ryoichi/atelier-lab --apply
 - **epg-ui.service**（自宅・サーバ・自動起動・active）— 番組表 UI（EPGStation の前に置く自前の画面）
 - **fridge-dashboard.service**（自宅・定期実行(本体)・手動・timer駆動）— 冷蔵庫ダッシュボードを作り直す
 - **fridge-dashboard.timer**（自宅・定期実行・手動・inactive）— 冷蔵庫ダッシュボードを1分ごとに作り直す  **← 動いていない**
