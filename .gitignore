@@ -1,0 +1,15 @@
+# build output / deps
+dist/
+node_modules/
+.astro/
+
+# pagefind (生成物)
+public/pagefind/
+
+# env / logs
+.env
+.env.production
+npm-debug.log*
+
+# OS
+.DS_Store
